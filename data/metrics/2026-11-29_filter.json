@@ -1,0 +1,16 @@
+{
+  "total_raw": 488,
+  "dup_title": 226,
+  "no_date": 0,
+  "too_old": 196,
+  "gate1_fail": 27,
+  "gate2_fail": 18,
+  "passed": 21,
+  "gate2_samples": [
+    "Taiwan Cement calls for action against low-priced cement imports - Taiwan News",
+    "Taiwan Stocks Rebound 956 Points, but Foreign Investors Still Pull NT$49.18 Billion; Taiwan Glass Hi",
+    "Foreign Investors Dump 140,000 Taiwan Glass Shares Over 7 Straight Sessions, Yet Stock Defies Trend ",
+    "Vulcan Materials: Rock-Solid Business But A Rocky Valuation (NYSE:VMC) - Seeking Alpha",
+    "Vulcan Files New Case Against Mexico - MEXICONOW"
+  ]
+}
