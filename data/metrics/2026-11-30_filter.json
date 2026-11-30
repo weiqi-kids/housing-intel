@@ -1,0 +1,16 @@
+{
+  "total_raw": 509,
+  "dup_title": 217,
+  "no_date": 0,
+  "too_old": 208,
+  "gate1_fail": 33,
+  "gate2_fail": 27,
+  "passed": 24,
+  "gate2_samples": [
+    "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+    "Asia Cement (China) Holdings Corp (4OJ.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Taiwan Stocks Rebound 956 Points, but Foreign Investors Still Pull NT$49.18 Billion; Taiwan Glass Hi",
+    "Foreign Investors Dump 140,000 Taiwan Glass Shares Over 7 Straight Sessions, Yet Stock Defies Trend ",
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance"
+  ]
+}

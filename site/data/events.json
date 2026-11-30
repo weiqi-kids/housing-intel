@@ -1,5 +1,361 @@
 [
   {
+    "id": "crh-2026-11-30-001",
+    "date": "2026-11-30",
+    "companies": [
+      "crh"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "CRH to Acquire Leading Aggregates Position in Brisbane, Australia",
+    "summary": "<p>Acquisition of leading aggregates producer Karreman Quarries expands CRH’s connected portfolio in one of Australia’s fastest-growing regions NEW YORK – November 30, 2026 – CRH (NYSE: CRH), the lead",
+    "sources": []
+  },
+  {
+    "id": "nippon_steel-2026-11-30-002",
+    "date": "2026-11-30",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Nippon Steel Corporation 2027 Q2 - Results - Earnings Call Presentation (OTCMKTS:NPSCY) 2026-11-29 - Seeking Alpha",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkJMdFRfc1Fmak5rTno2cVo0enI1RkJLblNreTc2d1l0cWFEa1VCMzJBcC1iZU9VT29jZDJpd2NmS0lQSm1yVFRqVGl4THFPdzNnWXl6cDZOVC1yNG1qdmtLMzE4M3dYNkJpcUhxaW",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkJMdFRfc1Fmak5rTno2cVo0enI1RkJLblNreTc2d1l0cWFEa1VCMzJBcC1iZU9VT29jZDJpd2NmS0lQSm1yVFRqVGl4THFPdzNnWXl6cDZOVC1yNG1qdmtLMzE4M3dYNkJpcUhxaWpmcHpxQ2kwbGI4V3FXaG5LZ1pmVGcwRXlXMEJRRmtzRUl5dDUyVXNUajFTT29yVjVjSV8zLTVpcTZWaGNp?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nippon_steel-2026-11-30-003",
+    "date": "2026-11-30",
+    "companies": [
+      "nippon_steel"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "NYK opens ¥10,600 bid for NS United as Nippon Steel plans to sell into a cheaper buyback - Tokyo Brief",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXBQcm1BSkJJNlVPRktIcGpfVE1MWjJyUzZzQi1qOXhoWF8xSnlaV1oxSzdSUGFvalZHRlctT25vQk1BRW4wNjBxeW8xNmdQbEVkZWJPSjdYOHJjbWhnS3ZWSGQzTDVTazNILVFJSE",
+    "sources": [
+      {
+        "name": "nippon_steel",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTXBQcm1BSkJJNlVPRktIcGpfVE1MWjJyUzZzQi1qOXhoWF8xSnlaV1oxSzdSUGFvalZHRlctT25vQk1BRW4wNjBxeW8xNmdQbEVkZWJPSjdYOHJjbWhnS3ZWSGQzTDVTazNILVFJSEFXY1VyUGhfeVZDMGJMajhmVmUycUtTdw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "vulcan_materials-2026-11-30-004",
+    "date": "2026-11-30",
+    "companies": [
+      "vulcan_materials"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Vulcan Materials Reopens Legal Battle Over Calica - Mexico Business News",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzBIZnpQZTJIRzRvbExxZF80UzllbTlwRnRvcmhzSTlvNDZRc3Ztdk9aaWxHdkVLODUtdm9uc1RVV2w1djJwbnQtNDIxQ2tOcmFrMnJVbG5Tb3NiRkZXZUxsZEUxN0pKVFY3cVg3RE",
+    "sources": [
+      {
+        "name": "vulcan_materials",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzBIZnpQZTJIRzRvbExxZF80UzllbTlwRnRvcmhzSTlvNDZRc3Ztdk9aaWxHdkVLODUtdm9uc1RVV2w1djJwbnQtNDIxQ2tOcmFrMnJVbG5Tb3NiRkZXZUxsZEUxN0pKVFY3cVg3REd4eWJtbkh6d2k4dHJCVktXcVZncG5TdjlubGhjYUlzSlV6YXM?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-005",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Coca-Cola, Chevron and Caterpillar Keep Raising Dividends Through Different Economic Cycles - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPWW45eHZqUnpZWmcwcExSUjRIc3pTT19VTDVMLTdTbHlBUmhyLV8ySVQ3N1RIcFdqRjlHWmY1Wl9jQ2ZNOVdQQWw3dVdKYjlqUVlCTFRPZXU5eF9xS2hnRk1SbzZCaEVYZ091RHk3cm",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWW45eHZqUnpZWmcwcExSUjRIc3pTT19VTDVMLTdTbHlBUmhyLV8ySVQ3N1RIcFdqRjlHWmY1Wl9jQ2ZNOVdQQWw3dVdKYjlqUVlCTFRPZXU5eF9xS2hnRk1SbzZCaEVYZ091RHk3cmJxU2Jjc1B4dVZZdHFzd1pHZF9kNzdnUVN0WUlqMjdlTnQ4Q3hQVnE2TV9hdXJDR04tdnBoZk5LTmNYbTFscXF2Z05ydV83S2VleEdKTG83QUk0aDZ3YmdmUG9VZlpPR2M?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-006",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar, Alphabet Inc. Cl A Share Gains Contribute To Dow's 217-Point Jump - Moomoo",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3pYdEctemVUREtLOWZHcTU5V2VHSl8xTTZTalRmMXNLV21ReFJ0ZWxfM2V3cy1LbWNMdDlNTzQ2V1NnZEJBU0xpeGUtdjFQUWFmOVBUX18zT0szRDhKM1VGaWFuZVRHZE9RX1pYc2",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb3pYdEctemVUREtLOWZHcTU5V2VHSl8xTTZTalRmMXNLV21ReFJ0ZWxfM2V3cy1LbWNMdDlNTzQ2V1NnZEJBU0xpeGUtdjFQUWFmOVBUX18zT0szRDhKM1VGaWFuZVRHZE9RX1pYc2l2S3gwX0R0WkdLcjliUzNGOURIUnJHQnNicnNnb0pnWmZWbm90TWVwbmVGZHJFakpxS181VU9R?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-007",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Form 4 CATERPILLAR INC For: Nov 25 Filed by: Creed Joseph E - StreetInsider",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0xIMWxNcWRscE1VRVBXYWRKVlE2ZjZDcTBuLURDUHBUNjNxcU81WkNfSlMxV2VqZEY1RUdod0EwUEl0Zkp2RllzZzdUN2J0bEUxS1BBQ0ZuSTVzUzNGczNYanEyOHh2T3dHNkU2Q1",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0xIMWxNcWRscE1VRVBXYWRKVlE2ZjZDcTBuLURDUHBUNjNxcU81WkNfSlMxV2VqZEY1RUdod0EwUEl0Zkp2RllzZzdUN2J0bEUxS1BBQ0ZuSTVzUzNGczNYanEyOHh2T3dHNkU2Q1VLNnFMYktzRFBON0l1bmROWjluMUdHcEljSEs5VmlITG9VNmtpRWxYTEdnSDZ6S19jRlpmOHFiZjdrMnRrNVZHblVORnlPTEF1cllN?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-008",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Will Caterpillar stock break $604.01 resistance amid short-term buyer control? - Traders Union",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlR5NV9Lc2hxamdzSFhhMEZfcE1McExzMUVCY1VpakdmalFsRjZ3cG1LaHBwZ2d6MjJkNXpTUGFPZjVRRzVBWXNxbEgwWnl4bmtpZHJta2RPelB6UklFcGQ0TW9ndnhVbWdSY2VfVH",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTlR5NV9Lc2hxamdzSFhhMEZfcE1McExzMUVCY1VpakdmalFsRjZ3cG1LaHBwZ2d6MjJkNXpTUGFPZjVRRzVBWXNxbEgwWnl4bmtpZHJta2RPelB6UklFcGQ0TW9ndnhVbWdSY2VfVHpiTWRqOXFQT2tSOEdySFJBcmxSOVBZVVNGSkNzWGFMX0twb0dtcE9yMw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "caterpillar-2026-11-30-009",
+    "date": "2026-11-30",
+    "companies": [
+      "caterpillar"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Caterpillar CEO Creed Acquires 29 Phantom Stock Units - kalkine.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3FlM0U0VzJUcW1weDM0RHItVWdQd0IwZlo3bHZZRXR2WG1mMnVUM3FrcV9ueFlyWHlGb3BNMk96cldzUzRucDd6SHJoLWRfX0JreThXTVN4enBvYmlGRWM4N0UyUlk3N0tUNVVpbl",
+    "sources": [
+      {
+        "name": "caterpillar",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ3FlM0U0VzJUcW1weDM0RHItVWdQd0IwZlo3bHZZRXR2WG1mMnVUM3FrcV9ueFlyWHlGb3BNMk96cldzUzRucDd6SHJoLWRfX0JreThXTVN4enBvYmlGRWM4N0UyUlk3N0tUNVVpblFhZmVYQktKbEwwTHJjVTVoQy1rWW1pQmtQT090S2w0UFRTMG1WdDhR?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dr_horton-2026-11-30-010",
+    "date": "2026-11-30",
+    "companies": [
+      "dr_horton"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Own D.R. Horton? You’re Also Betting On Rates - Trefis",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxORDFvU3FGUXFDZU9wNnphYVBVbmlhaFRkOTdwY3IxOVhjQWFROTg5LWJZTkdpb1BlVlhOQW9lV2xYaVR2a2hDQ3dJLUZmUHh3c0wzVUpsQXl3SDJkV3ZhVE5BN3NMeEhGVXVsU0Fren",
+    "sources": [
+      {
+        "name": "dr_horton",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORDFvU3FGUXFDZU9wNnphYVBVbmlhaFRkOTdwY3IxOVhjQWFROTg5LWJZTkdpb1BlVlhOQW9lV2xYaVR2a2hDQ3dJLUZmUHh3c0wzVUpsQXl3SDJkV3ZhVE5BN3NMeEhGVXVsU0FrenhqaWRLZ2x0c1JYQ1hYZDhqVS03T05rN3Y2SUhCRk10UlNrVTNhb1FMODktcUhTQ0lVTHU3TUVn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "dr_horton-2026-11-30-011",
+    "date": "2026-11-30",
+    "companies": [
+      "dr_horton"
+    ],
+    "topics": [],
+    "impact": "positive",
+    "title": "Promise signs deal with D.R. Horton to expand Physical AI production - Evertiq",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQanJXNmc5YVVjaHNwbTJtMEVRZnZnVjZLUFktWnFhNVk3cmkteDJicWNrd2xCbDdxUEwxNGJtSi1aZVJ1MmlIMks5UlNyT3VfMkU4eFhKbnhjWVJzTzhZbnh6cGxkT1FkSUVPWnlQZl",
+    "sources": [
+      {
+        "name": "dr_horton",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanJXNmc5YVVjaHNwbTJtMEVRZnZnVjZLUFktWnFhNVk3cmkteDJicWNrd2xCbDdxUEwxNGJtSi1aZVJ1MmlIMks5UlNyT3VfMkU4eFhKbnhjWVJzTzhZbnh6cGxkT1FkSUVPWnlQZlhYWDJNWWVEajJKcjlIQjFKX05uQVZjaEFISzBONFlfVE1fMGJOQjJqaDBtUnI2M3JjZ2lWNGdrOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-012",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "The River District set to deliver latest neighborhood with access to Catawba River - The Business Journals",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQalhsai1nRUV1dk9jUmc0LTJzQ1BmR2JGeDJVN29SdGFLTmFwTEpyaURXMUlKUk1sRDVGQmdWUnhfSWFXeTFDZElLSzZ3X3FiYmo0bENLNGk4ZjNaTm5uNEFVQ0hQVWZKcGR1NjgxWE",
+    "sources": [
+      {
+        "name": "toll_brothers",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQalhsai1nRUV1dk9jUmc0LTJzQ1BmR2JGeDJVN29SdGFLTmFwTEpyaURXMUlKUk1sRDVGQmdWUnhfSWFXeTFDZElLSzZ3X3FiYmo0bENLNGk4ZjNaTm5uNEFVQ0hQVWZKcGR1NjgxWERvWW0xS29hWm1uR2x2V00xSkYycGQ2aXZ4a1RKd29VNGZuTU4tWTQ2R3F0V01WazdYcGdfbGtjSE4?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toll_brothers-2026-11-30-013",
+    "date": "2026-11-30",
+    "companies": [
+      "toll_brothers"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "negative",
+    "title": "Toll Brothers Fiscal 2027 Earnings Likely to Miss Estimates Amid Lower Home Deliveries, Margin Pressure, Oppenheimer Says - marketscreener.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYXVhbGZENEFZYkxtVzZKaWFyZXljcXVKelBJWjJsalpDaTBNbFBid0JlX2dBSE9DajFDTmNZbExhYVBnVWZ2a3ZxYUU4bElYRzUxeVlEaE4wcWs4anU2d1FkYzNsejBmOGpUdXppbG",
+    "sources": [
+      {
+        "name": "toll_brothers",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPYXVhbGZENEFZYkxtVzZKaWFyZXljcXVKelBJWjJsalpDaTBNbFBid0JlX2dBSE9DajFDTmNZbExhYVBnVWZ2a3ZxYUU4bElYRzUxeVlEaE4wcWs4anU2d1FkYzNsejBmOGpUdXppbGtCTXFGR2lZTmFCcEJIM0xJZ0lMMUl0Sm9GNXpfUlZLU2pYX0tnTS1BYzFkS3ZkYkNiZ0gwNzQ3RGktMTVMRC1xUGpJLUpLbm8yQ1VCalhvd1FrbUVsN1ROVmROMzRKMFFfcGNOenNWQ05nT29SX2Z4Z2RpMDJmLUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toll_brothers-2026-11-30-014",
+    "date": "2026-11-30",
+    "companies": [
+      "toll_brothers"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "Toll Brothers, Inc. (TOL) Stock Forecasts - Yahoo Finance",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0VBQjl0RzlZcWJ6bGtsTXZ6ZG5EYzR6aTZqR0RSZ2M4MjNiYWRvNmxSUHJsZ25rYVh3RTdxWHFPc3dwakFrUnFfZEY3b05DVWhlUnp3c3BCMzk1aFA5Q0laWmkyQXVacG1kMURuY3",
+    "sources": [
+      {
+        "name": "toll_brothers",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0VBQjl0RzlZcWJ6bGtsTXZ6ZG5EYzR6aTZqR0RSZ2M4MjNiYWRvNmxSUHJsZ25rYVh3RTdxWHFPc3dwakFrUnFfZEY3b05DVWhlUnp3c3BCMzk1aFA5Q0laWmkyQXVacG1kMURuY3F6X0Zjdm81VG1fNTdKVmlqRzVDS2wzX0pEUUE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "kb_home-2026-11-30-015",
+    "date": "2026-11-30",
+    "companies": [
+      "kb_home"
+    ],
+    "topics": [
+      "guidance"
+    ],
+    "impact": "neutral",
+    "title": "KB Home (NYSE:KBH) Share Price, Forecast & Analysis - Stocks Down Under",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FRjRzckExQkp4NFhNUm03V1BBQ0wxV1Rsd2JMWjNGTjN4bUlDemN2SFhXcFdTRVloRmxMYmtsbzZDY2hMVk9pNkFMdWItcXpUekE?oc=5\" target=\"_blank\">KB Home (NYSE:KB",
+    "sources": [
+      {
+        "name": "kb_home",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FRjRzckExQkp4NFhNUm03V1BBQ0wxV1Rsd2JMWjNGTjN4bUlDemN2SFhXcFdTRVloRmxMYmtsbzZDY2hMVk9pNkFMdWItcXpUekE?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-016",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "The growing Sydney precinct putting liveability first – and the new release helping buyers get in - Real Estate",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHR5WEUta3Z2QXQyaHFDWmsyc3F5aElieUxOanRBbGRCbDFsWmRqU0Q3RTV2emQ2eG5lSFdXc1BOcTRaQVdtVEVFejduZU1GNktSMFV2eFpYRFBxdDh4LUczRGdBdUZ0ZUw0TmxqYT",
+    "sources": [
+      {
+        "name": "sekisui_house",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcHR5WEUta3Z2QXQyaHFDWmsyc3F5aElieUxOanRBbGRCbDFsWmRqU0Q3RTV2emQ2eG5lSFdXc1BOcTRaQVdtVEVFejduZU1GNktSMFV2eFpYRFBxdDh4LUczRGdBdUZ0ZUw0TmxqYTVrZVJRQzlLNmo5RE1KcG1pQmlqNGg5OTBzaVdxWllPUEtJU2pMYXA5dDlMSHZVX2JKWFNIQW5YemRVTHhENjlKSmdSaFRxYmszR2VUdHpZVDVUak1pRFFhcGh6QQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "sumitomo_forestry-2026-11-30-017",
+    "date": "2026-11-30",
+    "companies": [
+      "sumitomo_forestry"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Sumitomo Forestry to capitalize Wood Next at ¥18bn for domestic-timber LSL plant - Tokyo Brief",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVdOU1oyckg1ZkxiWHloSmdDWHc2MWhUYVpJOEdLZURkM21ZVWVsTVE1OXNNWFdpaXd5RWczR3FVMHV6bDdsek5JbDlpUkt3a2FYZmNTR3dwNHY1RnExUk1qNlZ4Z2t0YlhRN2FfNG",
+    "sources": [
+      {
+        "name": "sumitomo_forestry",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVVdOU1oyckg1ZkxiWHloSmdDWHc2MWhUYVpJOEdLZURkM21ZVWVsTVE1OXNNWFdpaXd5RWczR3FVMHV6bDdsek5JbDlpUkt3a2FYZmNTR3dwNHY1RnExUk1qNlZ4Z2t0YlhRN2FfNGZuX2ZoOXFVUC1tMVNRRnlRNndfNEtadw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-018",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike - 24/7 Wall St.",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxONGl6TWs1VVE2Rmpmb24wNnVqTmlEM2dGNHRzLXpubldIUUZvMmNfeTEtWkZtZVhjaDBjWXhnZVBCUFg0aHgxTWZKb3dmQ2wzYXdWY1NzSlVaMzlia3BjQWlEMjZYWkVJYmRtdFhGc0",
+    "sources": [
+      {
+        "name": "google_housing_market",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGl6TWs1VVE2Rmpmb24wNnVqTmlEM2dGNHRzLXpubldIUUZvMmNfeTEtWkZtZVhjaDBjWXhnZVBCUFg0aHgxTWZKb3dmQ2wzYXdWY1NzSlVaMzlia3BjQWlEMjZYWkVJYmRtdFhGc0xqOUFwalJxTVhvN0JkS3gyUnVFQVRQLWtWTV85R3ZYSzJIWWJWQW95N0F5VzhnenY5MG92UA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "unknown-2026-11-30-019",
+    "date": "2026-11-30",
+    "companies": [],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Why capital structure drives better homebuilder decisions - HousingWire",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9sdDFab0dXcFNhSmJkaEQ1Y1NjRDB2UUpjb3p3Tl9VYVNOeV9SWTgzbEVvVmlhTjRZZlRxUDk3MlltRGhXYkhsUHFoYlJyR3BJdUhyaWVDSVJwUHR3YjFCSkd5elRKcWZ4XzFza1BPcH",
+    "sources": [
+      {
+        "name": "google_housing_market",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sdDFab0dXcFNhSmJkaEQ1Y1NjRDB2UUpjb3p3Tl9VYVNOeV9SWTgzbEVvVmlhTjRZZlRxUDk3MlltRGhXYkhsUHFoYlJyR3BJdUhyaWVDSVJwUHR3YjFCSkd5elRKcWZ4XzFza1BPcHhhQXEwVTZuOFBn?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "caterpillar-2026-11-29-001",
     "date": "2026-11-29",
     "companies": [
@@ -115,6 +471,26 @@
       {
         "name": "kb_home",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYThBRjFwU016dmkza2VzZDVwYXJZR2hVaU5UdjRTZ0cwaFFxbjQ4N185Y1hTMldzdTNJdW9lb3oxR01pMWV2bjBua091aFY4bkVRZ21SZWNNZXBnUVBhSkRPQlNPbDdMNy1Qd3lzSnFTN1hyRTJEeGZuMkdKS1NmNnlJR1VaaHktQ0xxRllQYkJmUQ?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "asia_cement-2026-11-29-007",
+    "date": "2026-11-29",
+    "companies": [
+      "asia_cement"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Asia Cement Co Ltd (183190.KQ) Seasonal Returns Chart - Yahoo Finance - Yahoo! Finance Canada",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iZVBrTVJ1ZWhhTDVSQ2FuUkh1OW9oVE45NEVXeHhxdVBIWkxaTjA5RS1HYWJjTTc2MUlOUjNqSlBjRnFrVWlLRXRnV09jOEFabEJwSFljQlhva3M1ZXdqX3g3QlNWN1Zq?oc=5\" tar",
+    "sources": [
+      {
+        "name": "asia_cement",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iZVBrTVJ1ZWhhTDVSQ2FuUkh1OW9oVE45NEVXeHhxdVBIWkxaTjA5RS1HYWJjTTc2MUlOUjNqSlBjRnFrVWlLRXRnV09jOEFabEJwSFljQlhva3M1ZXdqX3g3QlNWN1Zq?oc=5",
         "type": "rss"
       }
     ]
@@ -676,6 +1052,26 @@
       {
         "name": "sekisui_house",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeDREdGNnbm16NV90ZjUxNENxNUQxcTV4dmYzQm41N2hfcURXV09Kei0xSWVEMjVXaDN5UnlHTFE5UElsQm9kRS1sUkJNR05WUE9UQmZjYTBqd0taWEJMamVkaXpkQ0U4aEFHVml1ZzlVeWVBYmFsYjJPQTNvUHhtUm11Rm1Fck84WXlSVVh1YnRwZGNEOE0yTVRMb3hiUUZSRTdOaTlKeG9uVkFQYzY0RUdSNGVrUXZWX0ZuZWZlOA?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "nvr-2026-11-27-020",
+    "date": "2026-11-27",
+    "companies": [
+      "nvr"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Home builders stocks Q3 highlights: NVR - Webull",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yb1BYNkRyYmk4ZkJBSFBGVW15LVBmRUhldGRjYk01RXZqRkl0TER3ZVUzb1gzbkpkYWhGVjRtcUV0a0YyMzU1WnpNRVltbmdGZU9nREZRX0k?oc=5\" target=\"_blank\">Home bui",
+    "sources": [
+      {
+        "name": "kb_home",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yb1BYNkRyYmk4ZkJBSFBGVW15LVBmRUhldGRjYk01RXZqRkl0TER3ZVUzb1gzbkpkYWhGVjRtcUV0a0YyMzU1WnpNRVltbmdGZU9nREZRX0k?oc=5",
         "type": "rss"
       }
     ]
@@ -1855,6 +2251,26 @@
     ]
   },
   {
+    "id": "saint_gobain-2026-11-25-033",
+    "date": "2026-11-25",
+    "companies": [
+      "saint_gobain"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Air Liquide Egypt strengthens footprint in Sokhna Industrial Basin with official start of supply to Saint-Gobain’s Glass Plants in Egypt under long-term agreement - Egypt Today",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0NFMDQ5WDZBcTRyR1VoeGJvWWFfUUczcUx6ZWlEc0FIT245Y3hOcnoxNnA2bl9RakZlNnk5eEpJNEhmZnJtQ2RxZl9hNFo1UXI0OENWRy1jSlRYR3U4cXFTRWNXMGN2aFcwSVhSZl",
+    "sources": [
+      {
+        "name": "saint_gobain",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY0NFMDQ5WDZBcTRyR1VoeGJvWWFfUUczcUx6ZWlEc0FIT245Y3hOcnoxNnA2bl9RakZlNnk5eEpJNEhmZnJtQ2RxZl9hNFo1UXI0OENWRy1jSlRYR3U4cXFTRWNXMGN2aFcwSVhSZlFLQmRFSkhxeDNWVFRESzRoaDY2TXBaSE1MU0NEVHRZck9ERmlTclEzQmZZMjMxUWZJNVF0QzlFY2lqMS1EcWJlbG12WFZLZw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
     "id": "vulcan_materials-2026-11-24-001",
     "date": "2026-11-24",
     "companies": [
@@ -2567,6 +2983,44 @@
       {
         "name": "sekisui_house",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwWUtlRUpNeEg2T2NYRUNaR0lyZ1BWaXo4aW5rSWhGRl9OazQxUFZaY3hYcl9WN1JneHdKQlZqMlAtc1BpdUJ4RVF2VGEycExtVlppd1lWUFBnZXV1MjBCYm5FU1U?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toll_brothers-2026-11-24-039",
+    "date": "2026-11-24",
+    "companies": [
+      "toll_brothers"
+    ],
+    "topics": [
+      "earnings"
+    ],
+    "impact": "neutral",
+    "title": "Ridgecrest Estates by Toll Brothers Now Open in Pittsboro, North Carolina - markets.businessinsider.com",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGFqQ3RScEFJTVpBeUdISU00cmgxMmtDakR1RlhLQkRjekxRQWhFZW9fMEp3cmdVR0VVVVhkei01dGdQOFNqbkhsOWhueUhpMnZ0elBndC1jX25ZMVJvM0ZMb3ZmdE5RVV84cDlObU",
+    "sources": [
+      {
+        "name": "toll_brothers",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTGFqQ3RScEFJTVpBeUdISU00cmgxMmtDakR1RlhLQkRjekxRQWhFZW9fMEp3cmdVR0VVVVhkei01dGdQOFNqbkhsOWhueUhpMnZ0elBndC1jX25ZMVJvM0ZMb3ZmdE5RVV84cDlObU5nS2YwYlRRTXloQ1lPMFVRR24xMjE5R1BDX0RDTFo4OWkwd1UzWE9WbTliZm9tMzFwM1IxRFZBb3EzX1pzejdISHptYnNiNFJJN1BQTnVKQ0JHMERIT3dObmx0aw?oc=5",
+        "type": "rss"
+      }
+    ]
+  },
+  {
+    "id": "toll_brothers-2026-11-24-040",
+    "date": "2026-11-24",
+    "companies": [
+      "toll_brothers"
+    ],
+    "topics": [],
+    "impact": "neutral",
+    "title": "Buffington Homes by Toll Brothers Announces Ellis Estates Community Coming Soon to East Fayetteville, Arkansas - Quantisnow",
+    "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTjVGSzc2Qmx3OHIxcGRxNHJDWVNqMDVENE56Rm45YUlOWXBvaUxLNU0yYjVQSElOMFlmUzdNMDRYLUJ0UUpVOS1yZmJLQ0RvenVCaEJQTTN4eTB1QkRZSTh3LUotQnp2LWttbVBGYT",
+    "sources": [
+      {
+        "name": "toll_brothers",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTjVGSzc2Qmx3OHIxcGRxNHJDWVNqMDVENE56Rm45YUlOWXBvaUxLNU0yYjVQSElOMFlmUzdNMDRYLUJ0UUpVOS1yZmJLQ0RvenVCaEJQTTN4eTB1QkRZSTh3LUotQnp2LWttbVBGYTI3TmNIUURscnZxRG5CY3JZOUgwUzgxR2lfWWsxZVdDdEt1TGQ5U24yUVdEZmRoOTZKeHVlLTlURGZqaGhhMlA1NDd3aGlqbGhZ?oc=5",
         "type": "rss"
       }
     ]
