@@ -1,0 +1,16 @@
+{
+  "total_raw": 509,
+  "dup_title": 209,
+  "no_date": 0,
+  "too_old": 196,
+  "gate1_fail": 27,
+  "gate2_fail": 28,
+  "passed": 49,
+  "gate2_samples": [
+    "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+    "Asia Cement (China) Holdings Corp (4OJ.MU) Seasonal returns chart - Yahoo Finance UK",
+    "Taiwan Stocks Rebound 956 Points, but Foreign Investors Still Pull NT$49.18 Billion; Taiwan Glass Hi",
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "NIPPON STEEL CORP. Stock 12‑Month Price Target Raised to JPY 753.33, Implies 11% Upside - TradingVie"
+  ]
+}

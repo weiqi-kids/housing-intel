@@ -1,182 +1,182 @@
 {
   "taiwan_cement": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "asia_cement": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "taiwan_glass": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "tung_ho_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "nippon_steel": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6711,
+    "latest": "2026-12-02",
+    "count": 6713,
     "history_complete": true
   },
   "crh": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "vulcan_materials": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "caterpillar": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "saint_gobain": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6915,
+    "latest": "2026-12-01",
+    "count": 6916,
     "history_complete": true
   },
   "cathay_real_estate": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "huaku": {
     "earliest": "2002-08-27",
-    "latest": "2026-11-30",
-    "count": 6001,
+    "latest": "2026-12-02",
+    "count": 6003,
     "history_complete": true
   },
   "chong_hong": {
     "earliest": "2004-05-24",
-    "latest": "2026-11-30",
-    "count": 5547,
+    "latest": "2026-12-02",
+    "count": 5549,
     "history_complete": true
   },
   "highwealth": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "ruentex": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "kindom": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "farglory": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "huang_hsiang": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6691,
+    "latest": "2026-12-02",
+    "count": 6693,
     "history_complete": true
   },
   "dr_horton": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "lennar": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "pultegroup": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "toll_brothers": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "kb_home": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "nvr": {
     "earliest": "2000-01-03",
-    "latest": "2026-11-30",
-    "count": 6768,
+    "latest": "2026-12-01",
+    "count": 6769,
     "history_complete": true
   },
   "daiwa_house": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6711,
+    "latest": "2026-12-02",
+    "count": 6713,
     "history_complete": true
   },
   "sekisui_house": {
     "earliest": "2000-01-04",
-    "latest": "2026-11-30",
-    "count": 6711,
+    "latest": "2026-12-02",
+    "count": 6713,
     "history_complete": true
   },
   "sumitomo_forestry": {
     "earliest": "2001-01-04",
-    "latest": "2026-11-30",
-    "count": 6449,
+    "latest": "2026-12-02",
+    "count": 6451,
     "history_complete": true
   },
   "etf_vnq": {
     "earliest": "2004-09-29",
-    "latest": "2026-11-30",
-    "count": 5578,
+    "latest": "2026-12-01",
+    "count": 5579,
     "history_complete": true
   },
   "etf_xlre": {
     "earliest": "2015-10-08",
-    "latest": "2026-11-30",
-    "count": 2802,
+    "latest": "2026-12-01",
+    "count": 2803,
     "history_complete": true
   },
   "etf_xhb": {
     "earliest": "2006-02-06",
-    "latest": "2026-11-30",
-    "count": 5237,
+    "latest": "2026-12-01",
+    "count": 5238,
     "history_complete": true
   },
   "etf_itb": {
     "earliest": "2006-05-05",
-    "latest": "2026-11-30",
-    "count": 5175,
+    "latest": "2026-12-01",
+    "count": 5176,
     "history_complete": true
   }
 }
