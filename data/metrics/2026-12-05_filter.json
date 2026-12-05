@@ -1,0 +1,16 @@
+{
+  "total_raw": 518,
+  "dup_title": 245,
+  "no_date": 0,
+  "too_old": 163,
+  "gate1_fail": 35,
+  "gate2_fail": 41,
+  "passed": 34,
+  "gate2_samples": [
+    "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie",
+    "US-based Vulcan Materials, awarded under 1% of damages sought, takes Mexico back to arbitration - Me"
+  ]
+}
