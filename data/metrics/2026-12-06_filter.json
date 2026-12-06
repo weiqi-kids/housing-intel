@@ -1,0 +1,16 @@
+{
+  "total_raw": 515,
+  "dup_title": 252,
+  "no_date": 0,
+  "too_old": 163,
+  "gate1_fail": 37,
+  "gate2_fail": 43,
+  "passed": 20,
+  "gate2_samples": [
+    "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+    "Is Nippon Steel Still Undervalued as U.S. Steel Spending Rises? - Shanghai Metals Market",
+    "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Can Nippon Steel (TSE:5401) Stay Undervalued As Spending Rises? - Yahoo Finance",
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat"
+  ]
+}
