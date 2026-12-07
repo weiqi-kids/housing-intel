@@ -1,0 +1,16 @@
+{
+  "total_raw": 517,
+  "dup_title": 241,
+  "no_date": 0,
+  "too_old": 166,
+  "gate1_fail": 41,
+  "gate2_fail": 45,
+  "passed": 24,
+  "gate2_samples": [
+    "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+    "Nippon Steel Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+    "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+    "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+    "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie"
+  ]
+}

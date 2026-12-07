@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:22:24.276897Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nippon_steel-2026-12-07-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel Trading lifts Sansui Iron Works stake to 15% - Dealroom",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFVZVJmdjVYSjFacHRHMHphNzROOTlMUi1WZUlTTjNzQzNwcDJvRFYzQ2ZSZ3g1RlE3RzBPYXlvNGtwVW1mUU5nQnAxSXZoVGRVNmNNYXc0U3lndnlwam91RFZ1Mk5mbm5sQWhLdTFqUElqc0dzSHg4cEMxWURtTFhuT3AwWDhaMXU0eFE3ZngySEJj?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nippon_steel-2026-12-07-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel Trading backs Vietnam energy-steel maker SRE - Dealroom",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQVBtamh3NW1HUU1OY0dRX28yWkhVYk1OeThtODNSdS1GMFRLOWdSNWlQMUF3NU03Nmx6OTNPcjQ2Tm9aQmZVVnRkVFExVU9jU1h2Ukw3Z1hSd0JFQ0s5TGlSNHE0N2ZUM2JVelNjUHhjZmJ4S2RKcDFQVkF4dUlJcmVzS3lUNWM5Z0RQbnRxemNtZTN3ZEE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "caterpillar-2026-12-07-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar (NYSE:CAT) Share Price, Forecast & Analysis - Stocks Down Under",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "guidance"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54Y1pOdnNwY2tkTnA3OEJaOGtHaGRHVFhCaGdtTzRzaHpfMENTZGhtbkJnVk5KbFBxd0FnaUVRbGVDMURwZHFvaU1vMk9aY2U5Q2VkNlk5cHNBaXc1?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "saint_gobain-2026-12-07-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Saint-Gobain Completes Acquisition Of D.S. Brown In North America - TradingView",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTExZmU2SkJhT1h2OGlzcDZ0cGFEMFRXdWFXS2JEU09oVFlxZEpYSnUxNUpSY3dDaEJXTTFnSGtxNjNGMmVjbzJvcUd1b09VQ3pRWU1vZ1ZKZUhoQXhvSXdEX2F2SjROenFIeVROZl9fYlVHUE5GRjV3ZFc0RHRYMktOb1E0bzdEc2gweDJPNFk2LWxTQWFqNlJ5OVhrZm53VEJBcG1la2swZS11QUNVYjd6a1hCZl9HbzM4SVcwVDJkSVVrSmpZVlVUNzA0Tzg?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "saint_gobain-2026-12-07-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Gibraltar Industries Completes $208 Million Sale of Infrastructure Business to Saint-Gobain - citybiz",
+      "companies": [
+        "saint_gobain"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEJfME5McFhIS2hCRXNXVEhFQ3BrLUl2S2JoM3ZnRnAzcVc3MFBOQUdkdlBNMWdXalp0c1RPTUVQOWRYQzJkVjFDb1FOd0cxYWFwaXRwQXFGN1lSUnZQYWN2RzlMN01IN1BLLUxyeDRaTXpsNzdNbnpUcElzM2RCX1V0cEFubHVkVWJmSzRiT3hYalc5QVA3RGhid0ZNelpBOTYzV1lmTS1LMEZyM2FNRVFZcXU4UlRRdjZ5RmNPU05sX1pnY2JkVQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 14,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 14,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "saint_gobain",
+        "count": 7
+      },
+      {
+        "id": "nippon_steel",
+        "count": 2
+      },
+      {
+        "id": "toll_brothers",
+        "count": 2
+      },
+      {
+        "id": "caterpillar",
+        "count": 1
+      },
+      {
+        "id": "ruentex",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 14
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 517,
+    "dup_title": 241,
+    "too_old": 166,
+    "gate1_blocked": 41,
+    "gate2_blocked": 45,
+    "passed": 24,
+    "pass_rate": "8.7%",
+    "gate2_block_rate": "16.3%",
+    "gate2_samples": [
+      "Indigenous Groups Protest Taiwan Cement Infrastructure Project - New Bloom Magazine",
+      "Nippon Steel Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+      "Nippon Steel Corp (NPS.SG) Seasonal returns chart - Yahoo Finance UK",
+      "Esparto resident files appeal against Vulcan Materials mining permit extension - Daily Democrat",
+      "Argus Research maintains Vulcan Materials at Buy, raises price target to $315 from $300 - TradingVie"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為聖戈班、Nippon Steel、Toll Brothers相關動態：「Nippon Steel Trading lifts Sansui Iron Works stake to 15%...」。主要關注主題為財報、展望，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Nippon Steel Trading lifts Sansui Iron Works stake to 15% - Dealroom（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Nippon Steel Trading backs Vietnam energy-steel maker SRE - Dealroom（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
