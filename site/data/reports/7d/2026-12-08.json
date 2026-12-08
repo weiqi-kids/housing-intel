@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "date_range": {
+    "start": "2026-12-02",
+    "end": "2026-12-08"
+  },
+  "generated_at": "2026-12-08T20:00:47.839877Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "dr_horton-2026-12-08-017",
+      "date": "2026-12-08",
+      "title": "D.R. Horton and PulteGroup raise dividends as h... - Pluang",
+      "importance_score": 0.95
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 85,
+      "last_week": 57,
+      "week_over_week_change": "+49%",
+      "sentiment_this_week": -0.01
+    },
+    "guidance": {
+      "this_week": 5,
+      "last_week": 6,
+      "week_over_week_change": "-17%",
+      "sentiment_this_week": 0.0
+    },
+    "housing_starts": {
+      "this_week": 2,
+      "last_week": 0,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    },
+    "construction_cost": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": 0.0
+    },
+    "mortgage_rates": {
+      "this_week": 2,
+      "last_week": 2,
+      "week_over_week_change": "N/A",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "caterpillar": {
+      "event_count": 16,
+      "sentiment_avg": 0.06,
+      "rank": 3
+    },
+    "nippon_steel": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "vulcan_materials": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "saint_gobain": {
+      "event_count": 21,
+      "sentiment_avg": 0.12,
+      "rank": 2
+    },
+    "ruentex": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "dr_horton": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "toll_brothers": {
+      "event_count": 26,
+      "sentiment_avg": -0.08,
+      "rank": 1
+    },
+    "huang_hsiang": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "lennar": {
+      "event_count": 2,
+      "sentiment_avg": -0.25,
+      "rank": 9
+    },
+    "pultegroup": {
+      "event_count": 6,
+      "sentiment_avg": -0.08,
+      "rank": 5
+    },
+    "kb_home": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 12
+    },
+    "taiwan_cement": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "tung_ho_steel": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 14
+    },
+    "sekisui_house": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 200,
+        "last": 170,
+        "change_pct": 17.6
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-02",
+      "event_count": 29,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-03",
+      "event_count": 37,
+      "sentiment_avg": 0.04
+    },
+    {
+      "date": "2026-12-04",
+      "event_count": 50,
+      "sentiment_avg": 0.02
+    },
+    {
+      "date": "2026-12-05",
+      "event_count": 15,
+      "sentiment_avg": -0.17
+    },
+    {
+      "date": "2026-12-06",
+      "event_count": 11,
+      "sentiment_avg": 0.09
+    },
+    {
+      "date": "2026-12-07",
+      "event_count": 15,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-08",
+      "event_count": 43,
+      "sentiment_avg": -0.06
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-02 ~ 2026-12-08）共 200 則事件，重點為「D.R. Horton and PulteGroup raise dividends as h...」。Lennar情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Lennar",
+        "reason": "本週情緒偏負面（-0.2），共 2 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "CAT",
+        "reason": "本週出現 16 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Nippon Steel",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

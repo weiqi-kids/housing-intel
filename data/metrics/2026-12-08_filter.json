@@ -1,0 +1,16 @@
+{
+  "total_raw": 510,
+  "dup_title": 219,
+  "no_date": 0,
+  "too_old": 158,
+  "gate1_fail": 37,
+  "gate2_fail": 51,
+  "passed": 45,
+  "gate2_samples": [
+    "New Research on Infrastructure & Affordability",
+    "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+    "SMM steel | Nippon Steel Trading to Invest in Vietnamese Steel Pipe Manufacturer SRE - Shanghai Meta",
+    "Nippon Steel Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+    "ESR, Mitsubishi Estate, Nippon Steel Kowa Real Estate and JOIN to Develop Five Logistics Facilities "
+  ]
+}

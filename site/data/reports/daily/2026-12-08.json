@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T20:00:47.706014Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "dr_horton-2026-12-08-017",
+      "importance_score": 0.95,
+      "importance_reasons": [
+        "多公司提及",
+        "涉及財報"
+      ],
+      "title": "D.R. Horton and PulteGroup raise dividends as h... - Pluang",
+      "companies": [
+        "dr_horton",
+        "pultegroup"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdFQ2dy1SLTJkZmFxVGZlMjhTYmJjM3l5dlExZkZsMTdWR1RXUUN1QjE1VTlpU25vZ3pZNHFrb0tIMFVIdkNPZWlqajV3bEd5X2d5Qmw4WFpnbHRMa0I2UFBKSzFXYWtJdHAwMjBPbjQwa1JmY0VZbXU0NGhxcFRlbUdNQ2ZUSURNMlNGY241NHRjaktTcTkwNg?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "toll_brothers-2026-12-08-021",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Toll Brothers Q4 2026 Earnings Decline, Revenue Up 4% - AlphaStreet",
+      "companies": [
+        "toll_brothers"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZjZlTGZYR1BZNGI0T2dKMF9nNVpaRFR1RjVLZ3gzOXN2N1RyX0JGOFkzQU5ic1phZWtXZWU4TV80N2RIR1MxNmlMT2l2YjVKSVVZUDk0ZFZPNkd4VlVGODdLRDJ0X0lVN01YSmR1R3EyeXZxQmxaUS03Xzg2ZXFuR2RkUy1WR3BLVFAzdkJB0gGOAUFVX3lxTE1mNmVMZlhHUFk0YjRPZ0owX2c1WlpEVHVGNUtneDM5c3Y3VHJfQkY4WTNBTmJzWmFla1dlZThNXzQ3ZEhHUzE2aUxPaXZiNUpJVVlQOTRkVk82R3hWVUY4N0tEMnRfSVU3TVhKZHVHcTJ5dnFCbFpRLTdfODZlcW5HZGRTLVZHcEtUUDN2QkE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "taiwan_cement-2026-12-08-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Taiwan Cement Breaks Into TSMC Plant Construction Supply Chain With Low-Carbon Concrete; 10 Batching Plants Across Taiwan to Supply Material - BigGo Finance",
+      "companies": [
+        "taiwan_cement"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sZ2I5WEltelRZVXA1cU80U2w1NkE0V2pmQ2xCQ1VtcVNHaE9ZZ014WHdUN0VRb2ZjLXdjSzMyQ215ZWhuY2I5QjFJMVZaNHVKc2tQY2ZST2lndkRZMHJOSnA4RGUzYTVCUUtLWlNsUU1ITE5wMmc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "tung_ho_steel-2026-12-08-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Tung Ho Steel Enterprise Corp. Investor Conference — December 8, 2026 - finance.biggo.com",
+      "companies": [
+        "tung_ho_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVElnSkxvWU1oTEFROXlPZkFLLWNIYWdVTU9FaTlDaWVXYlctWTlYV052SlQxLUQ1dkJxSGpFOUV6alV2WC1yWGtvZmRWWmpZM1VFT0M4VTE4cHhJWlg4eXZFSjJ3eU9zT2RPNFpjdFl1emZiMDE0Ty1vLUszMHZqZA?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "caterpillar-2026-12-08-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar (CAT) Could Be 31% Undervalued After Recent Selloff - Yahoo Finance",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZm83X2hucWYtOE1RcUI4YWZoUE5VQ21sNjhTaTdZWUdDSFJtZk1ZNURjRzNaNmREZmRsZDliRlNYM2VkSVI5cnh5Zm9RQnBMTG1qWXJvajY5dnYyZjhKWk1nQ1FmbTdadWpNenI3WE5EUFA3Uy1NNHRobnQ2RVpYNmpjbHNxczVmaW5yVkhTMTFnLTcwb3dQM3FSMVBCY25uVW9V?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 34,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "housing_starts": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mortgage_rates": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "construction_cost": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 43,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 37,
+      "negative": 5
+    },
+    "top_companies": [
+      {
+        "id": "toll_brothers",
+        "count": 17
+      },
+      {
+        "id": "caterpillar",
+        "count": 5
+      },
+      {
+        "id": "saint_gobain",
+        "count": 4
+      },
+      {
+        "id": "pultegroup",
+        "count": 4
+      },
+      {
+        "id": "dr_horton",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 34
+      },
+      {
+        "id": "guidance",
+        "count": 3
+      },
+      {
+        "id": "housing_starts",
+        "count": 1
+      },
+      {
+        "id": "mortgage_rates",
+        "count": 1
+      },
+      {
+        "id": "construction_cost",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 510,
+    "dup_title": 219,
+    "too_old": 158,
+    "gate1_blocked": 37,
+    "gate2_blocked": 51,
+    "passed": 45,
+    "pass_rate": "15.5%",
+    "gate2_block_rate": "17.5%",
+    "gate2_samples": [
+      "New Research on Infrastructure & Affordability",
+      "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+      "SMM steel | Nippon Steel Trading to Invest in Vietnamese Steel Pipe Manufacturer SRE - Shanghai Meta",
+      "Nippon Steel Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+      "ESR, Mitsubishi Estate, Nippon Steel Kowa Real Estate and JOIN to Develop Five Logistics Facilities "
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 43 則事件，焦點為Toll Brothers、CAT、聖戈班相關動態：「D.R. Horton and PulteGroup raise dividends as h... - Pluang」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "D.R. Horton and PulteGroup raise dividends as h... - Pluang（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Toll Brothers Q4 2026 Earnings Decline, Revenue Up 4% - AlphaStreet（財報）",
+        "level": "red"
+      },
+      {
+        "text": "營建成本話題出現 1 則，需持續關注供應鏈壓力。",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
