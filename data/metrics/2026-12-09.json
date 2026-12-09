@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-09",
+  "total_events": 34,
+  "by_company": {
+    "nippon_steel": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "vulcan_materials": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "caterpillar": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "saint_gobain": {
+      "count": 2,
+      "sentiment_avg": 0.0
+    },
+    "lennar": {
+      "count": 1,
+      "sentiment_avg": -1.0
+    },
+    "pultegroup": {
+      "count": 4,
+      "sentiment_avg": 0.0
+    },
+    "toll_brothers": {
+      "count": 9,
+      "sentiment_avg": 0.11
+    },
+    "kb_home": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "daiwa_house": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    },
+    "sekisui_house": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 25,
+      "sentiment_avg": -0.06
+    },
+    "guidance": {
+      "count": 3,
+      "sentiment_avg": 0.0
+    },
+    "mortgage_rates": {
+      "count": 1,
+      "sentiment_avg": 0.0
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

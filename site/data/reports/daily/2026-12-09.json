@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T23:03:04.583049Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-09-033",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "Homebuilder delivers a sobering warning about the US housing market - Fox Business",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRU5zT21zbi05UlVXQzhsdXBpZ0JVWjMzMjdyNmw3a1c3T3ZVQUxiMExTUWhLc1hzLUpSWnRmZ1FuVC1XRFBsamoyYVJHQ1BNTWVMUnpOV1JhM3NLV1Q0SWVIa0dJOGZvQW1Lb3IxRC11S0ZoWGw0OXp0cGU1SlliZTVSR1hiTVRybkhCRW1qQVJ1LW9tRzYtQzhVZF96d9IBowFBVV95cUxQT0lKMjAtcmJPbEx1N2xmUU9kUkNpTXNwZWM3X2NOWnJWYmplTDdHdWZ4SDFUWEs5ZWEyVVFTQjNVczR0azlkVHZsMXRsWHhLTV82VmV5WkZBSU1pSldTT0h2R2w0WFdZMlBoLUU4ZUlqcVlJd3JXQ1c3V2o5UThsNWJGc01IbkdGMjRrakh4dUhSVXo1aXNVNmVaOU5HOEhxNWVZ?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "nippon_steel-2026-12-09-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel Kosice contracts Primetals for EAF - Kallanish",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ2gxYzFfNnV6SzVJeGJkbkM2dUU4ei1zYzc2Skt5amhBVGluRG9nS29TcldJa1pRUVRxSXNTT0gzSWN5bU8zTi1pMnZPUm9ZbFQ0RmtRV20tc0R6RktlYThmYjRaVkNzenlKTkEydlhoWTlTaWttbTlpdzF0R2N5Q3JEZEJQdExHcUNHTjRCZzliWUhQbTdXN0UxQnNPZTJhOGU1RHBQcmwtaDkxWEFVanJtOEx3cndtMHY0M0tnX3k1dw?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-09-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Obituary for Emma Dorean Herman - DellaVecchia, Reilly, Smith & Boyd Funeral Home, Inc.",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ld1FxcWVmTHZweEx1Ui1EQ2dBSjh3MjlZbEdVWWhnb2c5UDQ2eGpzWVZjM20yajVRQWNOem40bmJFWE41RFkxRWFjeUlLSUNtMndQMGUtYw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "vulcan_materials-2026-12-09-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Vulcan Materials upgraded by Berenberg with a new price target - Quantisnow",
+      "companies": [
+        "vulcan_materials"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUG84ZEZ1WGM5djF4WmZlbzVOdURDaWJPWFg0Q0RneGF2VS0yS1JXVnRYU3VtVnFoTTV5eVlodDdzT2NuNlE2aXFvS1pmV0dYb1dOZ3Q1RHJfcWk0VkVjVXV5N0hqdnJyNl9NdW9oalVVSEdmSWEyaWxLS1BDMmhFcS1JNS1QdzNKY1c5X09hSmhuWER6a1NLazB4QTN3dWxmQkNUOGRhYTk?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "vulcan_materials-2026-12-09-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Vulcan Materials stock posts upward price move as buyers dominate during moderate volatility - Traders Union",
+      "companies": [
+        "vulcan_materials"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdnkxaDhlTVhaa3VmVlk5SGEzdGxaQWx0eDdiaHRXeG9YQ1d2d3ZHVzhqbHdKSDJjOVpmNUJLLVRSa1FtOEdFbm4zaG9WU1F6UG52ZVZtWmU4ZW1YYTgyVUpiNmFiX0VIaWFFdlBqaE9XSjNUb2ZrVGFGbG14LVN0bDYyenNEcVhEMGRObm5UN3M?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 25,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.06,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "mortgage_rates": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 34,
+    "sentiment_distribution": {
+      "positive": 1,
+      "neutral": 30,
+      "negative": 3
+    },
+    "top_companies": [
+      {
+        "id": "toll_brothers",
+        "count": 9
+      },
+      {
+        "id": "vulcan_materials",
+        "count": 4
+      },
+      {
+        "id": "caterpillar",
+        "count": 4
+      },
+      {
+        "id": "pultegroup",
+        "count": 4
+      },
+      {
+        "id": "nippon_steel",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 25
+      },
+      {
+        "id": "guidance",
+        "count": 3
+      },
+      {
+        "id": "mortgage_rates",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 514,
+    "dup_title": 203,
+    "too_old": 173,
+    "gate1_blocked": 39,
+    "gate2_blocked": 54,
+    "passed": 45,
+    "pass_rate": "14.5%",
+    "gate2_block_rate": "17.4%",
+    "gate2_samples": [
+      "New Research on Infrastructure & Affordability",
+      "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+      "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+      "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - EUROMETAL",
+      "Nippon Steel Slovakia Taps Primetals Technologies for Electric Steelmaking Project - https://megapro"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 34 則事件，焦點為Toll Brothers、Vulcan、CAT相關動態：「Homebuilder delivers a sobering warning about the US hous...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Homebuilder delivers a sobering warning about the US housing market - Fox Bus...（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Nippon Steel Kosice contracts Primetals for EAF - Kallanish（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 514,
+  "dup_title": 203,
+  "no_date": 0,
+  "too_old": 173,
+  "gate1_fail": 39,
+  "gate2_fail": 54,
+  "passed": 45,
+  "gate2_samples": [
+    "New Research on Infrastructure & Affordability",
+    "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+    "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+    "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - EUROMETAL",
+    "Nippon Steel Slovakia Taps Primetals Technologies for Electric Steelmaking Project - https://megapro"
+  ]
+}
