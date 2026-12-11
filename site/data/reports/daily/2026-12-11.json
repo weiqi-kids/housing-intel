@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:03:12.693618Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 519,
+    "dup_title": 198,
+    "too_old": 170,
+    "gate1_blocked": 38,
+    "gate2_blocked": 48,
+    "passed": 65,
+    "pass_rate": "20.2%",
+    "gate2_block_rate": "15.0%",
+    "gate2_samples": [
+      "New Research on Infrastructure & Affordability",
+      "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+      "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+      "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-11 無房地產產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

@@ -1,0 +1,16 @@
+{
+  "total_raw": 519,
+  "dup_title": 198,
+  "no_date": 0,
+  "too_old": 170,
+  "gate1_fail": 38,
+  "gate2_fail": 48,
+  "passed": 65,
+  "gate2_samples": [
+    "New Research on Infrastructure & Affordability",
+    "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+    "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+    "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+    "Nippon Steel Corp (NPS.DU) Seasonal returns chart - Yahoo Finance UK"
+  ]
+}
