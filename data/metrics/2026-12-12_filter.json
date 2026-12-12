@@ -1,11 +1,11 @@
 {
-  "total_raw": 518,
-  "dup_title": 216,
+  "total_raw": 1036,
+  "dup_title": 460,
   "no_date": 0,
-  "too_old": 167,
-  "gate1_fail": 40,
-  "gate2_fail": 48,
-  "passed": 47,
+  "too_old": 337,
+  "gate1_fail": 78,
+  "gate2_fail": 95,
+  "passed": 66,
   "gate2_samples": [
     "New Research on Infrastructure & Affordability",
     "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",

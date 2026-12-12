@@ -1,29 +1,187 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T01:07:41.680799Z",
-  "top_events": [],
+  "generated_at": "2026-12-12T23:40:48.777334Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nippon_steel-2026-12-12-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Primetals Wins Electric Steelmaking Project from Nippon Steel Slovakia - Machine Maker",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZVlyYXNvQTZvdzA2SzVtb05xNEEzNHFvV2ktVzBLUWlHY3B1SEZOMTk4UVAtV0VOVkItb3NUQmlnSUhYZktIb3JYMEZ1LUNpelBaRlBZZlVYdHU0ODE1bUpyV1d4RWlRQ2dFajNSYS1OVmRlQ3VKUDBIazdUQUxBR3g0UkVaUkxfNk0zUUQtaXZtd3JVd1FSNF84dzJnc0FiV3hWSzR4cw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "caterpillar-2026-12-12-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar (CAT) Receives a Buy from J.P. Morgan - The Globe and Mail",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYk83MUluR3lKanh2d1BCaDQyT0ZCRy1uM2tIRUpvT216c25WcVZoRWdrNW9CYjRNX05TSzM0WXN0UFZjUElGVXFYRlBUZ3lFejB0QTNIWjdFM1QxenNpZHEyNlZ1cDQ1bmMtVVB1NXlZYktpTEdwSWltWnNEc3k3TXpIV1JWYkFEOXlWV2lodHBQV1VpeUlFWHBBQkE4ZjB4ZWJEcV8tTzFVcUg4bTZkM3F6MUYzOTMxeEZXZ25NVU8wWV9FemkzR19WVXc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "dr_horton-2026-12-12-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Form 144 D.R. Horton For: 12 December By Investing.com - Investing.com Canada",
+      "companies": [
+        "dr_horton"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTDhIdVEyc2l3UExfV1IxMWpmalJsYjdnNUxPVmFTNWpSQThvOFZNYmQ3V2xFNm56Y1hieUwtdDdSNDBZWUdTTlhEOUdnMHBZOEZ3TWtMMzZNRl9BNng0T0lvelVQM0NEaVEzeF9PWVJQdEFIX3NUNzAwZ0FwWW9XZU12UW1CTUF6dGFxM1pfVWJIak5EQUFWVEMzWQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "toll_brothers-2026-12-12-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Giant luxury homebuilder Toll Brothers is preparing to buy land from housing market distressed builders - Fast Company",
+      "companies": [
+        "toll_brothers"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQlMtanRkb2RwY21YTnJvc3RFVnBjYmM2TkFnbzJ2SFkyOGx5eUg2dFRpT3haVjlQUG0weDhJV1M0WlY2SlAxSXoydmFkOUs5XzBFTVBtRkh5R3VHbFkzZHlBN1pCRXlaay1RVlRlSXhqMjVsczhJWkxBQ2NtRklVeU5rc3RBT3FzVlR0UFlMSmxNMWExY044ZkF6SncwNWI3X2luUkxkcUNjN19Yd1hXRlBSX2FrWDYzVkY5cE1HYTZydW05X3c?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "sekisui_house-2026-12-12-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Sekisui House Reit (TSE:3309) Stock May Still Be A Bargain On Earnings - Yahoo Finance",
+      "companies": [
+        "sekisui_house"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSzVkUzVQOWRwQW5SemFhajhodHlya1NMWWFMLVlMSUhPOGZwZWcybXB6QjBNLXVscEh0WEJFSTJmUENwcnJVdlFGNHNuOFJhUG95S0MtMjFPa0RmRzgxTGdGbUl4VDEzQzhtd05ndDVXaDA2SE5JMTlzVmg2UHUyd1I3bERHWmNWbFdLODNDb0NrVzRBdUQ4?oc=5"
+    }
+  ],
   "anomalies": [],
-  "topic_trends": {},
+  "topic_trends": {
+    "earnings": {
+      "today": 6,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 0,
+    "total_events": 6,
     "sentiment_distribution": {
       "positive": 0,
-      "neutral": 0,
+      "neutral": 6,
       "negative": 0
     },
-    "top_companies": [],
-    "top_topics": []
+    "top_companies": [
+      {
+        "id": "sekisui_house",
+        "count": 2
+      },
+      {
+        "id": "nippon_steel",
+        "count": 1
+      },
+      {
+        "id": "caterpillar",
+        "count": 1
+      },
+      {
+        "id": "dr_horton",
+        "count": 1
+      },
+      {
+        "id": "toll_brothers",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 6
+      }
+    ]
   },
   "filter_audit": {
-    "total_raw": 518,
-    "dup_title": 216,
-    "too_old": 167,
-    "gate1_blocked": 40,
-    "gate2_blocked": 48,
-    "passed": 47,
-    "pass_rate": "15.6%",
-    "gate2_block_rate": "15.9%",
+    "total_raw": 1036,
+    "dup_title": 460,
+    "too_old": 337,
+    "gate1_blocked": 78,
+    "gate2_blocked": 95,
+    "passed": 66,
+    "pass_rate": "11.5%",
+    "gate2_block_rate": "16.5%",
     "gate2_samples": [
       "New Research on Infrastructure & Affordability",
       "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
@@ -34,15 +192,15 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "2026-12-12 無房地產產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "summary": "今日共 6 則事件，焦點為Sekisui House、Nippon Steel、CAT相關動態：「Primetals Wins Electric Steelmaking Project from Nippon S...」。主要關注主題為財報，市場情緒中性。",
     "signals": [
       {
-        "text": "今日無重大異常訊號，產業動態平穩。",
-        "level": "green"
+        "text": "Primetals Wins Electric Steelmaking Project from Nippon Steel Slovakia - Mach...（財報）",
+        "level": "yellow"
       },
       {
-        "text": "建議持續監控後續發展動態。",
-        "level": "green"
+        "text": "Caterpillar (CAT) Receives a Buy from J.P. Morgan - The Globe and Mail（財報）",
+        "level": "yellow"
       }
     ]
   },
