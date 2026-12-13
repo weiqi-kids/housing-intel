@@ -1,0 +1,16 @@
+{
+  "total_raw": 514,
+  "dup_title": 245,
+  "no_date": 0,
+  "too_old": 177,
+  "gate1_fail": 38,
+  "gate2_fail": 43,
+  "passed": 11,
+  "gate2_samples": [
+    "New Research on Infrastructure & Affordability",
+    "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+    "Asia Cement (China) Holdings Corporation (AMNTF) Seasonal returns chart - Yahoo Finance UK",
+    "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+    "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center"
+  ]
+}

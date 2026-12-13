@@ -1,0 +1,166 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T23:28:39.818673Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "vulcan_materials-2026-12-13-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Vulcan Materials board chair to retire, successor named - The Business Journals",
+      "companies": [
+        "vulcan_materials"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWVOWjAwZldUUlhHcFctNG9wYWFkWjdyQ3hDOGVaUnE2Rnk1R0N1Vm1DTTdNaU1EaS0xNzA4cVNQeTNDSlphczlMV1BEWUdnTndKTFdKNHBhMlJ2VFpicG9jQVpGdU5PSXo5ZjFlVXhtRUstX2VQU3J4T3pBNkE2aC0xcVhCX2RtSUZkQTZ4SFZJdjAwa3UwVk9NVnkyOWVfSlNtcHdxWTgwRDFu?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "caterpillar-2026-12-13-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar Has Been “Cut in Half Almost Exactly” From Its High, per Mike Santoli. Is the AI Power Trade Over? - TIKR.com",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZTBVMWhBTktGRGlVNE1UOEdrTkVKUFlQbTFkUkVFNFdPUS0tcTRyeEdOczU4WnNFYndWRW80U0dVdzVYaWU0MW1PWWN5ZFJ2NTNGSEowRDBqb1QzM3dGa2Zha0lWSTU3R2hINmJyYmQ3aEhFM2hMaTZYQk5yQndydGNjYnZfY00wQjFENE9HX2tEZnk0LWhrMzR4QTZzOEVIMXMwOHZuME5pckVXLTV1cm93TXdkeXJiNllibmZISm5wcVpyV0VuMUV0YXlyeE83c2t0dnk0R0xFRjE3TUw4VUtHN1Q4c2xROHZEWjlqZHZScGZWeWxjSEJzNlFoQldaaUE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-13-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "$20 million Wilsonia Park opens at Melrose Park NSW - Architecture & Design",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTnllRjU2c2lOWE9UN184VFdCbUJQTXJWajVwZ2RQWW1hZkU5VGJjdGRUcHdIekJTTC0tbk1KRlZNd3BmV3k0RDdSZjRvRHhFTWh2U2FwOGRYNzQyTU95bkNmbElGbEJEMVJlRUo1eUVmdjg3SlpTWGNTVkdhOWZiakV6MlFwOXR3djQ3UDdJTHl0dDJpV0ZJa1RDYw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "vulcan_materials-2026-12-13-002",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Vulcan Materials Chairman Hill Retires, CEO Pruitt Succeeds Him - The Globe and Mail",
+      "companies": [
+        "vulcan_materials"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPejZsaDY0RjRzdVlCZnBZR0l6NkVPamJ4OVdqZWtHVTNhMUVvaF9TcmlFbGVIdVJSRGw1OHdlY2FOVGN3VkNsM2dxS0c3OC01Z3UzTDRQWVpCVTFzMGY0WnMwUU1vNjlpakxBUzc0WnJpZmVuYzhTNmhHM2p4TXZlcjhQSTcwRmNvSERWbmdIYXFIeDFtNlp3OWYzeHRnWFA0aFhieFNXS3hsRDR1SjFhSnRxUFY4YWNVYy1USDB5NVhnaERGNmUzazlQZ2pxZXlwWXNPZGs2RUNUY0E?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 3,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 4,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 4,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "vulcan_materials",
+        "count": 2
+      },
+      {
+        "id": "caterpillar",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 3
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 514,
+    "dup_title": 245,
+    "too_old": 177,
+    "gate1_blocked": 38,
+    "gate2_blocked": 43,
+    "passed": 11,
+    "pass_rate": "4.1%",
+    "gate2_block_rate": "16.0%",
+    "gate2_samples": [
+      "New Research on Infrastructure & Affordability",
+      "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+      "Asia Cement (China) Holdings Corporation (AMNTF) Seasonal returns chart - Yahoo Finance UK",
+      "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 4 則事件，焦點為Vulcan、CAT相關動態：「Vulcan Materials board chair to retire, successor named -...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Vulcan Materials board chair to retire, successor named - The Business Journals（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Caterpillar Has Been “Cut in Half Almost Exactly” From Its High, per Mike San...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
