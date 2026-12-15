@@ -1,0 +1,16 @@
+{
+  "total_raw": 515,
+  "dup_title": 227,
+  "no_date": 0,
+  "too_old": 175,
+  "gate1_fail": 39,
+  "gate2_fail": 40,
+  "passed": 34,
+  "gate2_samples": [
+    "New Research on Infrastructure & Affordability",
+    "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+    "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+    "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+    "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front"
+  ]
+}

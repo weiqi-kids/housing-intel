@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T04:26:08.037048Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "pultegroup-2026-12-15-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "PulteGroup Inc (PHM) Stock Down 3.3% but Still Overvalued -- GF Score: 92/100 - GuruFocus",
+      "companies": [
+        "pultegroup"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmRwSE5ZcnF4aFNLZERZaWw4R3Fqc2VITlVvNW1DOGRLdmhZTmhwM3RtNTNQZjE4N3dtSTJvbm81cS00NXVCVkxKdlRkNFBqYmRnVzNYMEFDWnlWTHZxbkVjdndYYmF2a002c2ZSQnNMcmFxMlR0a3YyRVlpX3gwbmFPU29fQ25HMWtTZjROLVhSbWVyOXNMRnh0bm5mWW1LVUtvdXhxa3d4b2M?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 1,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "pultegroup",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 515,
+    "dup_title": 227,
+    "too_old": 175,
+    "gate1_blocked": 39,
+    "gate2_blocked": 40,
+    "passed": 34,
+    "pass_rate": "11.8%",
+    "gate2_block_rate": "13.9%",
+    "gate2_samples": [
+      "New Research on Infrastructure & Affordability",
+      "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+      "Taiwan Cement begins supplying low-carbon concrete to TSMC - Taiwan News",
+      "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+      "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 1 則事件，焦點為Pulte相關動態：「PulteGroup Inc (PHM) Stock Down 3.3% but Still Overvalued...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "PulteGroup Inc (PHM) Stock Down 3.3% but Still Overvalued -- GF Score: 92/100...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Pulte為今日主要關注企業。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

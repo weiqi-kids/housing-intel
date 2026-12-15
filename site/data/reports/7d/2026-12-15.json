@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-15",
+  "date_range": {
+    "start": "2026-12-09",
+    "end": "2026-12-15"
+  },
+  "generated_at": "2026-12-15T04:26:08.183520Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-12-09-033",
+      "date": "2026-12-09",
+      "title": "Homebuilder delivers a sobering warning about the US housing market - Fox Business",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 35,
+      "last_week": 85,
+      "week_over_week_change": "-59%",
+      "sentiment_this_week": -0.04
+    },
+    "guidance": {
+      "this_week": 3,
+      "last_week": 5,
+      "week_over_week_change": "-40%",
+      "sentiment_this_week": 0.0
+    },
+    "mortgage_rates": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "nippon_steel": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "vulcan_materials": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "caterpillar": {
+      "event_count": 6,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "saint_gobain": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "lennar": {
+      "event_count": 1,
+      "sentiment_avg": -1.0,
+      "rank": 8
+    },
+    "pultegroup": {
+      "event_count": 5,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "toll_brothers": {
+      "event_count": 10,
+      "sentiment_avg": 0.1,
+      "rank": 1
+    },
+    "kb_home": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "daiwa_house": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "sekisui_house": {
+      "event_count": 3,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "dr_horton": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 200,
+        "last": 221,
+        "change_pct": -9.5
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-09",
+      "event_count": 52,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-10",
+      "event_count": 66,
+      "sentiment_avg": -0.05
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 37,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 9,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 5,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 30,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 1,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-09 ~ 2026-12-15）共 200 則事件，重點為「Homebuilder delivers a sobering warning about t...」。Lennar情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Lennar",
+        "reason": "本週情緒偏負面（-1.0），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "Nippon Steel",
+        "reason": "本週出現 3 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "Vulcan",
+        "reason": "本週出現 6 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
