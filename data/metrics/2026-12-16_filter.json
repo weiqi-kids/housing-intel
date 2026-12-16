@@ -1,11 +1,11 @@
 {
-  "total_raw": 510,
-  "dup_title": 228,
+  "total_raw": 1031,
+  "dup_title": 471,
   "no_date": 0,
-  "too_old": 176,
-  "gate1_fail": 35,
-  "gate2_fail": 27,
-  "passed": 44,
+  "too_old": 341,
+  "gate1_fail": 77,
+  "gate2_fail": 67,
+  "passed": 75,
   "gate2_samples": [
     "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
     "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",

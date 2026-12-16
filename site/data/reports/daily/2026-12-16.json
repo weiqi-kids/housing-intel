@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T03:27:03.774451Z",
+  "generated_at": "2026-12-16T18:38:55.971859Z",
   "top_events": [
     {
       "rank": 1,
@@ -47,12 +47,90 @@
         "score": 0.0
       },
       "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1VLUTJvVkhVZ0R5RkRlUUdkSldFZ0VyTVBkM085WlA3NVJrdkVYbTRBUWhjeUhEMnJLcmd5dGRFVEs2cFE1MUdTMno5NzczOHhjeS1NdkNTX1B6azM1bzJuV2dFX2dPMkJQbVFZX1RFX2ZmdFZRM2dkSkhKR09Qdi0zWmg4N3Nabnc?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "asia_cement-2026-12-16-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Asia Cement joins Taiwan’s carbon trading pilot - CemNet.com",
+      "companies": [
+        "asia_cement"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0FYckFHQ1JDWTZwU2t5X3VESjNhMi1Wd0hfbTNLaEVyeWZjYVNnbFBqS2hNbmtKdGJWQm1LR3l0aTRTMHB5cGstaVZub3BlaHM4S01tZTlXWV9NTmJyM3ZULXQwWWdSaU9zd19Eb085UzFmVkoxQ2I4N3RaeUQ2eS1RNGhneUZNLXpLcE9GNWtYTm90SlpEUw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2026-12-16-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "U. S. Steel Announces $475 Million Investment at Gary Works to Strengthen American Steel Manufacturing - FinancialContent",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUFNBbUQ4OVZYSDhhQkhzbGxPdzZZcm5EZ1RXYWpwdDB4cTBiVUprb1hHNl9NanZYWkozVGgycWRWaW44LW1GSFZFWmxOd0tqTko5RmJDM0puNkQ3RVZoNE1pMEliLXpVTWd3Sjh2ejc1aWZQem1DSkphbXZBdU1fWVVNb2VRQ1ZmczFPSTFQaW05RVNKandveXI1MkJobmxrTHBISjcxYzljZzFoNVBZR2ptQThHVDdYcWp1TW5nVUFHNXpDNmVlZktTMVdJTlQzVXNjX1gyQUt5NDhNaTVsVTdLQXEzMjd4V2ZNaXdIdDhZeXA5V3JzSG5OUlBZZGs?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "unknown-2026-12-16-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nucor, Ecolab among large-cap materials stocks with strongest momentum grades - TradingView",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVlIyWUZHYVNjS2x6dzRJYWVFRlBnbUczT1VpZFlDeWhOMUd3Mk9IazlndW80NGg1RDVtaFVub2dYbEVwT0sxeEdrTTZ6Y2tteldfMUU2WUJqMVlaM0Q3V01YT3Fscml3d3R0bDBtcE5BZmYwM1B5dXVMMEJjaExuTHJ2T0dsdzBrUnZmMTZaSW51TGhLVTZVT1MyR09yeU4zZXg1QnU4alFGcV9JR1FwSm1xcWVzMVpaSmJaTy1fNkZWcHNwSEVsam0xYzY5WnN1LWRtclFn?oc=5"
     }
   ],
   "anomalies": [],
   "topic_trends": {
     "earnings": {
-      "today": 2,
+      "today": 24,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.02,
+      "sentiment_7d_avg": null
+    },
+    "construction_cost": {
+      "today": 1,
       "7d_avg": 0,
       "30d_avg": 0,
       "yoy_same_week": null,
@@ -64,34 +142,54 @@
   },
   "supply_chain_activity": [],
   "stats": {
-    "total_events": 2,
+    "total_events": 32,
     "sentiment_distribution": {
-      "positive": 0,
-      "neutral": 2,
-      "negative": 0
+      "positive": 1,
+      "neutral": 30,
+      "negative": 1
     },
     "top_companies": [
       {
+        "id": "caterpillar",
+        "count": 7
+      },
+      {
+        "id": "toll_brothers",
+        "count": 5
+      },
+      {
+        "id": "saint_gobain",
+        "count": 3
+      },
+      {
         "id": "ruentex",
+        "count": 1
+      },
+      {
+        "id": "asia_cement",
         "count": 1
       }
     ],
     "top_topics": [
       {
         "id": "earnings",
-        "count": 2
+        "count": 24
+      },
+      {
+        "id": "construction_cost",
+        "count": 1
       }
     ]
   },
   "filter_audit": {
-    "total_raw": 510,
-    "dup_title": 228,
-    "too_old": 176,
-    "gate1_blocked": 35,
-    "gate2_blocked": 27,
-    "passed": 44,
-    "pass_rate": "15.6%",
-    "gate2_block_rate": "9.6%",
+    "total_raw": 1031,
+    "dup_title": 471,
+    "too_old": 341,
+    "gate1_blocked": 77,
+    "gate2_blocked": 67,
+    "passed": 75,
+    "pass_rate": "13.4%",
+    "gate2_block_rate": "12.0%",
     "gate2_samples": [
       "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
       "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
@@ -102,7 +200,7 @@
     "alert": false
   },
   "llm_analysis": {
-    "summary": "今日共 2 則事件，焦點為Ruentex Development相關動態：「Ruentex Development stock: TWD 3.4bn property gain due in...」。主要關注主題為財報，市場情緒中性。",
+    "summary": "今日共 32 則事件，焦點為CAT、Toll Brothers、聖戈班相關動態：「Ruentex Development stock: TWD 3.4bn property gain due in...」。主要關注主題為財報、營建成本，市場情緒中性。",
     "signals": [
       {
         "text": "Ruentex Development stock: TWD 3.4bn property gain due in Q1 - AD HOC NEWS（財報）",
@@ -110,6 +208,10 @@
       },
       {
         "text": "Sarasota County reaffirms desire to purchase Smith Farm and prevent developme...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "營建成本話題出現 1 則，需持續關注供應鏈壓力。",
         "level": "yellow"
       }
     ]
