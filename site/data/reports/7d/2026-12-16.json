@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-16",
+  "date_range": {
+    "start": "2026-12-10",
+    "end": "2026-12-16"
+  },
+  "generated_at": "2026-12-16T03:27:03.865556Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "taiwan_glass-2026-12-10-005",
+      "date": "2026-12-10",
+      "title": "Taiwan Glass November Revenue Hits Record NT$5.683 Billion as Foreign Investors Turn Net Buyers, Shares Lock at Limit-Up - BigGo Finance",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 12,
+      "last_week": 108,
+      "week_over_week_change": "-89%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "nippon_steel": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "caterpillar": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 1
+    },
+    "dr_horton": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 5
+    },
+    "toll_brothers": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "sekisui_house": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 2
+    },
+    "vulcan_materials": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "pultegroup": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "ruentex": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 192,
+        "last": 244,
+        "change_pct": -21.3
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-10",
+      "event_count": 67,
+      "sentiment_avg": -0.04
+    },
+    {
+      "date": "2026-12-11",
+      "event_count": 38,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-12",
+      "event_count": 9,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-13",
+      "event_count": 5,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "event_count": 32,
+      "sentiment_avg": 0.03
+    },
+    {
+      "date": "2026-12-15",
+      "event_count": 39,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 2,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-10 ~ 2026-12-16）共 192 則事件，重點為「Taiwan Glass November Revenue Hits Record NT$5....」。財報為本週焦點話題。",
+    "watchlist": [
+      {
+        "company": "Nippon Steel",
+        "reason": "本週有 1 則相關事件，建議持續追蹤動態。"
+      },
+      {
+        "company": "CAT",
+        "reason": "本週有 2 則相關事件，建議持續追蹤動態。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

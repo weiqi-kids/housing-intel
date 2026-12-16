@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T03:27:03.774451Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "ruentex-2026-12-16-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Ruentex Development stock: TWD 3.4bn property gain due in Q1 - AD HOC NEWS",
+      "companies": [
+        "ruentex"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOXBpaHRmZnptUHRNWEtqZzZJSHZ5SnNaOTA3QWdsTVNwZmczN21ONFhSOV80aDV1Q2tkUEphblMtSXQyMkVVZEVHUllWMEFUQm5JSnJxNmhzWHcta05US3BlWlhMWjE0M2Nqd1BTRkdxb1JsRkN1bkdic1gzZ2JJdzVrNFIyYWgtOGpkTnVfX0taMElwYnVJeVpJUXpzamR1Uk9VOThqcXF5U0tCclFOaVNNdEdDdXJiMVE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-16-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Sarasota County reaffirms desire to purchase Smith Farm and prevent development - Suncoast Searchlight",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ1VLUTJvVkhVZ0R5RkRlUUdkSldFZ0VyTVBkM085WlA3NVJrdkVYbTRBUWhjeUhEMnJLcmd5dGRFVEs2cFE1MUdTMno5NzczOHhjeS1NdkNTX1B6azM1bzJuV2dFX2dPMkJQbVFZX1RFX2ZmdFZRM2dkSkhKR09Qdi0zWmg4N3Nabnc?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 2,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "ruentex",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 2
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 510,
+    "dup_title": 228,
+    "too_old": 176,
+    "gate1_blocked": 35,
+    "gate2_blocked": 27,
+    "passed": 44,
+    "pass_rate": "15.6%",
+    "gate2_block_rate": "9.6%",
+    "gate2_samples": [
+      "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+      "Taiwan Glass Industry Corp. Financial Disclosures & Filings - TradingView",
+      "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+      "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+      "Primetals to supply 180-tonne electric arc furnace to Nippon Steel Slovakia - EUROMETAL"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 2 則事件，焦點為Ruentex Development相關動態：「Ruentex Development stock: TWD 3.4bn property gain due in...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Ruentex Development stock: TWD 3.4bn property gain due in Q1 - AD HOC NEWS（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Sarasota County reaffirms desire to purchase Smith Farm and prevent developme...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
