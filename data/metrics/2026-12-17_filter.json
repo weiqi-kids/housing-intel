@@ -1,0 +1,16 @@
+{
+  "total_raw": 444,
+  "dup_title": 203,
+  "no_date": 0,
+  "too_old": 136,
+  "gate1_fail": 39,
+  "gate2_fail": 27,
+  "passed": 39,
+  "gate2_samples": [
+    "Asia Cement Co Ltd (183190.KQ) Seasonal returns chart - Yahoo Finance UK",
+    "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+    "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+    "Nippon Steel Slovakia has selected Primetals to build an electric arc furnace - GMK Center",
+    "Wrapped Vulcan Materials Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoR"
+  ]
+}
