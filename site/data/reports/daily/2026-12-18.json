@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T14:40:34.619149Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-18-013",
+      "importance_score": 0.9,
+      "importance_reasons": [
+        "涉及財報",
+        "情緒極端"
+      ],
+      "title": "California tax break bill returns as Florida pays for its own",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -1.0
+      },
+      "source_url": "https://www.housingwire.com/articles/california-tax-break-bill-returns-as-florida-pays-for-its-own/"
+    },
+    {
+      "rank": 2,
+      "event_id": "unknown-2026-12-18-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Star Cement secures clearance for 8Mta clinker project in Rajasthan - https://megaproject.com/",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVNHSnVGaUJJaVZMekJrUDB1MW1HZ29XMXVRNXFBQjhXZjQwakxfTlVGOFRVZUpoQ1V0VzFwYVZkdzFZTEpQcnphOXpOd2JOYnlqNll1Q2FuM1RGY2d0cVVCRFJ5LVJSYXBGeXBiWTJDdXdMM2J4RVpzSHdpb2QxOEczb1M5ZHFXbjM5WVhER3RDR1ZPdE9oWW82X0g3bHRSNklIeFln?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "caterpillar-2026-12-18-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Dividend Roundup: Oracle, Caterpillar, AT&T, Broadcom, and more - Seeking Alpha",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2RJYW1RWDhaRmlpQ2VoS3RhaDZlQXVGeHZNMk1mSEpzcXE0ei0zSFdleEpUaXVtZUVJcnVIYjVqX3FHSXRsc3FtZ1RpSDF5S2kzbFM4OGpZaTRlSzI3TDJzY2c4SV9vNmtaZldKckZrR0lzTXhCamJEd281czE3SWFoY0p3SlhEQ1U0bnFDSF9tczFHdllMRWZQSQ?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "caterpillar-2026-12-18-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar vs. Eaton: Which Industrial Giant Is Enjoying the Better Revenue Trend? - The Motley Fool",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNajFnckhIZ1NITVdQNG44QkZPdnpXMWFVTGMyT09lajczMjAwMGtlcUVRaHZrczZPWWhkQUd2a2xJaTNMTmdnZElDQ0NSZG0wbzFEUEhrTEZBUjllSXozYXllNS1pbzk5Ukw2N1dsRl9jaFY3WkdCSGZqWHNZM0NIYUFydDA0UUZ4T3Z5Z1RSSEY2QUM4TTBUektZRjRxZGJWaUswNUkzdkRydEt6TmJaQ1VsNFhtWmd0RVFnb2FZSGJkS3FEeEVRaw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "caterpillar-2026-12-18-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Dividend Roundup: Oracle, Caterpillar, AT&T, Broadcom, and more - TradingView",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3pCZmF6bUppNHB0b203WGYxR2tuSHZWamVTNk9IMkphcW5hTVprUDNNVjBLNC1nSGZJZ0dRdzdXUDdtUjQ1LXdQd0h3UXBKR1VoVHZBVnY2bno5NF93OEZlWlFSZGtLM3Bkc0x0cjhNMjBhcG9LUjdPRkcyelptUEczVGJRVGhGaEEzQTZQa2I5SlpQczVBLXZ4QmtqREJjeXlWUTI3Y25ONFVGcUZ6Z2RHdlpaMnprUmZISDd3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 13,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 2,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.25,
+      "sentiment_7d_avg": null
+    },
+    "mortgage_rates": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 14,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 12,
+      "negative": 2
+    },
+    "top_companies": [
+      {
+        "id": "lennar",
+        "count": 5
+      },
+      {
+        "id": "caterpillar",
+        "count": 4
+      },
+      {
+        "id": "kb_home",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 13
+      },
+      {
+        "id": "guidance",
+        "count": 2
+      },
+      {
+        "id": "mortgage_rates",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 517,
+    "dup_title": 229,
+    "too_old": 161,
+    "gate1_blocked": 42,
+    "gate2_blocked": 36,
+    "passed": 49,
+    "pass_rate": "17.0%",
+    "gate2_block_rate": "12.5%",
+    "gate2_samples": [
+      "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+      "Asia Cement Co Ltd (183190.KQ) Seasonal returns chart - Yahoo Finance UK",
+      "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+      "Wrapped Vulcan Materials Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoR",
+      "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 14 則事件，焦點為Lennar、CAT、KB Home相關動態：「California tax break bill returns as Florida pays for its...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "California tax break bill returns as Florida pays for its own（財報）",
+        "level": "red"
+      },
+      {
+        "text": "Star Cement secures clearance for 8Mta clinker project in Rajasthan - https:/...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

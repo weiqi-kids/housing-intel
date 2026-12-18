@@ -1,0 +1,16 @@
+{
+  "total_raw": 517,
+  "dup_title": 229,
+  "no_date": 0,
+  "too_old": 161,
+  "gate1_fail": 42,
+  "gate2_fail": 36,
+  "passed": 49,
+  "gate2_samples": [
+    "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+    "Asia Cement Co Ltd (183190.KQ) Seasonal returns chart - Yahoo Finance UK",
+    "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+    "Wrapped Vulcan Materials Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoR",
+    "Vulcan Materials Co (VMC): GF Score of 92 Signals Strong Outperformance Potential - GuruFocus"
+  ]
+}
