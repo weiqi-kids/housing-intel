@@ -1,0 +1,16 @@
+{
+  "total_raw": 514,
+  "dup_title": 256,
+  "no_date": 0,
+  "too_old": 153,
+  "gate1_fail": 45,
+  "gate2_fail": 44,
+  "passed": 16,
+  "gate2_samples": [
+    "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+    "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+    "Nippon Steel Corp (NPSA.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Rajat Naithani joins ArcelorMittal Nippon Steel India as Channel Marketing Manager - Exchange4Media",
+    "Wrapped Vulcan Materials Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoR"
+  ]
+}
