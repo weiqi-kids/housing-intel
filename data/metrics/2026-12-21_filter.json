@@ -1,0 +1,16 @@
+{
+  "total_raw": 504,
+  "dup_title": 239,
+  "no_date": 0,
+  "too_old": 140,
+  "gate1_fail": 52,
+  "gate2_fail": 48,
+  "passed": 25,
+  "gate2_samples": [
+    "Taiwan Cement Calls for Action Against Low-Priced Cement Imports - SME & Entrepreneurship Magazine",
+    "Hope and fear greet Nippon Steel’s $3 billion project near Pittsburgh - The Allegheny Front",
+    "ArcelorMittal Nippon Steel target 25-30% of India's automotive steel market by 2030 - The Economic T",
+    "Nippon Steel Corp (NPSA.DU) Seasonal returns chart - Yahoo Finance UK",
+    "ArcelorMittal Nippon Steel India eyes role in vehicle design as it moves beyond steel - The Financia"
+  ]
+}

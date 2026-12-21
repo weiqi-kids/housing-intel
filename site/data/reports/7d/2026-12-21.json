@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-21",
+  "date_range": {
+    "start": "2026-12-15",
+    "end": "2026-12-21"
+  },
+  "generated_at": "2026-12-21T17:32:54.153031Z",
+  "highlights": [
+    {
+      "rank": 1,
+      "type": "top_event",
+      "event_id": "unknown-2026-12-15-037",
+      "date": "2026-12-15",
+      "title": "A Record Housing Glut Is Taking Shape: Are ITB and XHB ETFs In Trouble? - iShares U.S. Home Construction - Benzinga",
+      "importance_score": 0.9
+    }
+  ],
+  "anomalies_7d": [],
+  "topic_7d_summary": {
+    "earnings": {
+      "this_week": 80,
+      "last_week": 68,
+      "week_over_week_change": "+18%",
+      "sentiment_this_week": -0.06
+    },
+    "construction_cost": {
+      "this_week": 3,
+      "last_week": 1,
+      "week_over_week_change": "+200%",
+      "sentiment_this_week": 0.0
+    },
+    "housing_starts": {
+      "this_week": 2,
+      "last_week": 1,
+      "week_over_week_change": "+100%",
+      "sentiment_this_week": -0.25
+    },
+    "guidance": {
+      "this_week": 5,
+      "last_week": 6,
+      "week_over_week_change": "-17%",
+      "sentiment_this_week": -0.1
+    },
+    "mortgage_rates": {
+      "this_week": 1,
+      "last_week": 2,
+      "week_over_week_change": "-50%",
+      "sentiment_this_week": 0.0
+    }
+  },
+  "company_7d_summary": {
+    "pultegroup": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 7
+    },
+    "ruentex": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 10
+    },
+    "asia_cement": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 11
+    },
+    "caterpillar": {
+      "event_count": 16,
+      "sentiment_avg": 0.03,
+      "rank": 1
+    },
+    "saint_gobain": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 3
+    },
+    "chong_hong": {
+      "event_count": 1,
+      "sentiment_avg": -0.5,
+      "rank": 12
+    },
+    "dr_horton": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 13
+    },
+    "lennar": {
+      "event_count": 11,
+      "sentiment_avg": -0.18,
+      "rank": 2
+    },
+    "toll_brothers": {
+      "event_count": 6,
+      "sentiment_avg": 0.08,
+      "rank": 5
+    },
+    "vulcan_materials": {
+      "event_count": 4,
+      "sentiment_avg": 0.0,
+      "rank": 6
+    },
+    "highwealth": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 8
+    },
+    "kb_home": {
+      "event_count": 8,
+      "sentiment_avg": 0.0,
+      "rank": 4
+    },
+    "huang_hsiang": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 14
+    },
+    "nippon_steel": {
+      "event_count": 2,
+      "sentiment_avg": 0.0,
+      "rank": 9
+    },
+    "daiwa_house": {
+      "event_count": 1,
+      "sentiment_avg": 0.0,
+      "rank": 15
+    }
+  },
+  "comparisons": {
+    "vs_last_week": {
+      "event_count": {
+        "this": 227,
+        "last": 267,
+        "change_pct": -15.0
+      }
+    }
+  },
+  "daily_breakdown": [
+    {
+      "date": "2026-12-15",
+      "event_count": 47,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-16",
+      "event_count": 57,
+      "sentiment_avg": -0.02
+    },
+    {
+      "date": "2026-12-17",
+      "event_count": 51,
+      "sentiment_avg": -0.06
+    },
+    {
+      "date": "2026-12-18",
+      "event_count": 35,
+      "sentiment_avg": -0.01
+    },
+    {
+      "date": "2026-12-19",
+      "event_count": 12,
+      "sentiment_avg": 0.0
+    },
+    {
+      "date": "2026-12-20",
+      "event_count": 8,
+      "sentiment_avg": -0.12
+    },
+    {
+      "date": "2026-12-21",
+      "event_count": 17,
+      "sentiment_avg": 0.0
+    }
+  ],
+  "llm_analysis": {
+    "summary": "本週（2026-12-15 ~ 2026-12-21）共 227 則事件，重點為「A Record Housing Glut Is Taking Shape: Are ITB ...」。Chong Hong Construction情緒偏負面，建議留意相關風險。",
+    "watchlist": [
+      {
+        "company": "Chong Hong Construction",
+        "reason": "本週情緒偏負面（-0.5），共 1 則相關事件，需關注後續發展。"
+      },
+      {
+        "company": "CAT",
+        "reason": "本週出現 16 則相關事件，為高關注企業，動態頻繁。"
+      },
+      {
+        "company": "聖戈班",
+        "reason": "本週出現 8 則相關事件，為高關注企業，動態頻繁。"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
