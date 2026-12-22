@@ -1,0 +1,16 @@
+{
+  "total_raw": 460,
+  "dup_title": 213,
+  "no_date": 0,
+  "too_old": 135,
+  "gate1_fail": 56,
+  "gate2_fail": 34,
+  "passed": 22,
+  "gate2_samples": [
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK",
+    "ArcelorMittal Nippon Steel target 25-30% of India's automotive steel market by 2030 - The Economic T",
+    "Nippon Steel Corp (NPSA.DU) Seasonal returns chart - Yahoo Finance UK",
+    "Wrapped Vulcan Materials Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoR"
+  ]
+}

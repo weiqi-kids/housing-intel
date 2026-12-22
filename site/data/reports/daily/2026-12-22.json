@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T15:32:34.209951Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "unknown-2026-12-22-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Family sells Plainville golf course to homebuilder, then buys another on Cape Cod - The Business Journals",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUmVGdWZ4amctRER1ZkJ0Q1MtTFBENTZFdUIycHlIZjZkNW1ZRmhOWUhvSHFoaHpBX0drM29fLV9KRjVVN2xtdkNMX1FwdzB4MHdISUc1QWhaNDAzUzJPaUFGZUlUYkJrdmNNXzNENlBGX1BodWlUQV9BRlUwVFRsaEZ6RjhqbWM0dUMzbVM5cU00bUlWWS1VYmZEbw?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "kb_home-2026-12-22-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Could KB Home (NYSE:KBH) Post Lower EPS Than USD 1.92 as Mortgage Rates Hover Near 7.15%? - kalkine.ca",
+      "companies": [
+        "kb_home"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "mortgage_rates",
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTUsyTmxkOURmcThpanhOX1BLcVl6aGtYQXExTDBCSlpyeXZJNTRHSXR1TFJCT2FRc3dhcGpEZ3VudXRtQ0tXc01pdHpaNVBEa0RHcjRmaUx1TkZLWkxxaXdTQ1hXVmp0M0NMWHhUWU9FWGtkYi1Jc1JyTWNpOUpqRXl1czV5TzEwQ3B1bWR3TkxuZF9JX3hYakYtTVZLNDRmd3ZjNnpOdWRUT3c3SFFUN0lKZThNMi1ucVE?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "kb_home-2026-12-22-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "KB Home earnings in focus: Can margins hold amid rate pressure? - Investing.com Canada",
+      "companies": [
+        "kb_home"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWjVCbWd2TlhNc0NmVENickY4eTVCMVBqcU9jSUgxUk1kS0k1VlZYOElYOVVoVkJsLWU0cEdJb2NfODdUMFM0aFFoSE5kaWMtc2VjdU50bmtZTTN1NmJVNnBmQnFuaURnc2FBVlJjT1lhVmlJZWVrYTNlT2lKdmVuZzBhbEludUR5QTd1WnhpZk9YLTBMbkVmZndmVHFiRjJvOFJ1ZE1tUmdYTk1ERllkeWhVTFZnRmF6YlBjN0VxZw?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "daiwa_house-2026-12-22-007",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "SoftBank, Daiwa House Begin Testing Humanoid Robot for Construction Work in Japan - AI Insider",
+      "companies": [
+        "daiwa_house"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzVNVEJvbUJOYzlTTlVPM2RQSlBDN2pXLXNJdzJvWmxBVUgtN3lWMGlLQTJ4cXdMaUJMbmwxdTZsZUdWM1Q2RVJGTkdVZVRnY1UxbF9fRDRsdEN1aS1VUnQwR09nWUprX2ZvR0d5RkpYREZWRGsySzRtQzRDQ0dwUVE3VnFEVU5uTWdZZFh0TWVXSFg4WVhqRUlFQU5GTEhiNmlkWVU5VjZyaE9QV2RMdTZIV1hod3Y0WUE?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "daiwa_house-2026-12-22-008",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Daiwa House Logistics Trust Plans A Japan Warehouse Swap - Finimize",
+      "companies": [
+        "daiwa_house"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWTZaODZkSXRXclB2MloyR0dfVkpLT0pFMVRRRElrVVgzNndYWkRFVGRpaXA1akZrV3BPNjJsWmlDRGJYWmgzdVZiRV92WlQ4d1JCVXQzYXZXTThzMkxjNU1lZU1NTDUweWFuU2psODgyX0g1QkZHUl9ZTXZjXzFubldoczJmZlNxTmVSUUR3?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 7,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.07,
+      "sentiment_7d_avg": null
+    },
+    "mortgage_rates": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 12,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 11,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "kb_home",
+        "count": 4
+      },
+      {
+        "id": "daiwa_house",
+        "count": 4
+      },
+      {
+        "id": "nippon_steel",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 7
+      },
+      {
+        "id": "mortgage_rates",
+        "count": 1
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 460,
+    "dup_title": 213,
+    "too_old": 135,
+    "gate1_blocked": 56,
+    "gate2_blocked": 34,
+    "passed": 22,
+    "pass_rate": "8.9%",
+    "gate2_block_rate": "13.8%",
+    "gate2_samples": [
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK",
+      "ArcelorMittal Nippon Steel target 25-30% of India's automotive steel market by 2030 - The Economic T",
+      "Nippon Steel Corp (NPSA.DU) Seasonal returns chart - Yahoo Finance UK",
+      "Wrapped Vulcan Materials Tokenized Stock (xStock): Funding, Investors, Team and Key Events - CryptoR"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 12 則事件，焦點為KB Home、Daiwa House Industry、Nippon Steel相關動態：「Family sells Plainville golf course to homebuilder, then ...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Family sells Plainville golf course to homebuilder, then buys another on Cape...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Could KB Home (NYSE:KBH) Post Lower EPS Than USD 1.92 as Mortgage Rates Hover...（房貸利率、財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
