@@ -1,0 +1,16 @@
+{
+  "total_raw": 501,
+  "dup_title": 210,
+  "no_date": 0,
+  "too_old": 138,
+  "gate1_fail": 50,
+  "gate2_fail": 57,
+  "passed": 46,
+  "gate2_samples": [
+    "Asia Cement Co., Ltd Market Cap – KRX:183190 - TradingView",
+    "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+    "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "SMM Stainless Steel Flash | Nippon Steel starts new stainless slab caster at Hikari for thicker plat"
+  ]
+}
