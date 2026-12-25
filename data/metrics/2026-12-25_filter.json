@@ -1,0 +1,16 @@
+{
+  "total_raw": 503,
+  "dup_title": 249,
+  "no_date": 0,
+  "too_old": 148,
+  "gate1_fail": 41,
+  "gate2_fail": 43,
+  "passed": 22,
+  "gate2_samples": [
+    "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+    "Asia Cement Co., Ltd Market Cap – KRX:183190 - TradingView",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia",
+    "ArcelorMittal Nippon Steel India Appoints Suraja Yekkar As Chief of Upstream Projects - Realty Plus "
+  ]
+}

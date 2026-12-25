@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T15:27:47.402134Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "nippon_steel-2026-12-25-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Nippon Steel commissions slab casting facility with an annual capacity of 500,000 tonnes in Hikari - SteelRadar",
+      "companies": [
+        "nippon_steel"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVHRyRnF4dmNyMEowT2RPQjBnNUZRbDYzbFVEZDR4VmlYb214VTNlWkdzR3ZxSkFLT0hTRnQ3MDZvVU1ydmdPNEIyX1Jhbk5peDJOaW02OWYxRVR1bFdmR3FkbzVpOTVsbGk3alIxT2RxQ0NNNnVUemlUVmV3cGREXy16cURQZzZITGxpSkZVV1pkNllmM0RvaXRzVGViZFh3Z0xVcDdoQjB5eEZXbU4wNGJBWElvUEt6MFdvVW4wZjdwSTZpTHpHNnNKRkRfRDA?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "vulcan_materials-2026-12-25-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Higher Interest Rates Weighed on Vulcan Materials’ (VMC) Performance - Yahoo Finance",
+      "companies": [
+        "vulcan_materials"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0x3TmNMYzJPa2pYYmxuV2RiaGtqQnBqaE1BQ2plbmVXczg4RHEwelBFRkZXR3hmVG9XS0pHQklHR1BOaUJHOFotV1dVWEpZU2cwMV9OZHVjWThZV2lYOUN6amVuOFZUdWV6eGlKYzA3ZzdsY0ZrMXExeGgwQWFPT2c5TG1handIaHhLN3d4eTB1S0szRXNBcHpQTzJEdHhkZHVV?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "unknown-2026-12-25-004",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Saint Gobain (ENXTPA:SGO) Stock May Be 18% Undervalued As Georgia Mill Deal Nears - Yahoo Finance",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXVvWXU3Nm0zR2wwTTQ4a2V0Tk1UdzB5dkNMMEhIZ29nbXBoc3B1U3BCYjhXNDRkeVdRcDQ4UEZHVkNrLWNJMlNmYlR1YUJkZzgxVURreFFDYXMwdndjZlRKd2dFMV9IR2FGaURfQktoWktoNTBIbmh6Y2JUSnZmOTRvbFBxUl9GcGlMRTBscmI0XzcwMGF1VV93?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "kb_home-2026-12-25-006",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Key facts: KB Home delays fiscal 2027 outlook; Goldman Sachs cuts target to $48 - TradingView",
+      "companies": [
+        "kb_home"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings",
+        "guidance"
+      ],
+      "sentiment": {
+        "label": "negative",
+        "score": -0.5
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmZaek9nZmxvZVg1MEZoaUszM0NQOVA1WXE0UlcyTmpKcmNUMGxVYW9XaXJQck9MVlNoVVpuQ3BZby1FeWhDaVdXU3dfR0FxU05ZeENLeTNrdDFsQkdTS015MVVldEg5RDVvYnVjV0VpS2xUbVluVHhPclFWbnpJNGt2U1dWQmhEZGlrYWJTeXd4YlJwTXNYX3hISEV4QnV4WkVNUE9PcEJPRzRYRkhycXp4MVVVWWg5VUttQ2hYcWpUVHVtZTBQNkticjVnbDJIWFJidw?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "caterpillar-2026-12-25-003",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Caterpillar (CAT) Could Be a Hidden AI Winner as Data Center Demand Surges - Yahoo Finance",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTdXWjdRUUprNXpDckRyR0VBd2hDV2ttaG1pWXFkNC0zWlIzTElyNXJRdUNKelIwZFJwbjlrVkcxNnBmZGlnTU1JcExSOUVQZVA3YzJhWm90aTgwOEI3YVpxVmNzTXd3QVJZcVIxUzYyWjNOVmxuUjBFUkNzd0pGM2p6TE44el9PTXZHMWgwRnlkaUE3U1ViYUFTQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.12,
+      "sentiment_7d_avg": null
+    },
+    "guidance": {
+      "today": 1,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": -0.5,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 6,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 1
+    },
+    "top_companies": [
+      {
+        "id": "nippon_steel",
+        "count": 1
+      },
+      {
+        "id": "vulcan_materials",
+        "count": 1
+      },
+      {
+        "id": "caterpillar",
+        "count": 1
+      },
+      {
+        "id": "lennar",
+        "count": 1
+      },
+      {
+        "id": "kb_home",
+        "count": 1
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      },
+      {
+        "id": "guidance",
+        "count": 1
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 503,
+    "dup_title": 249,
+    "too_old": 148,
+    "gate1_blocked": 41,
+    "gate2_blocked": 43,
+    "passed": 22,
+    "pass_rate": "8.7%",
+    "gate2_block_rate": "16.9%",
+    "gate2_samples": [
+      "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+      "Asia Cement Co., Ltd Market Cap – KRX:183190 - TradingView",
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.HM) Seasonal returns chart - Yahoo Finance Australia",
+      "ArcelorMittal Nippon Steel India Appoints Suraja Yekkar As Chief of Upstream Projects - Realty Plus "
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 6 則事件，焦點為Nippon Steel、Vulcan、CAT相關動態：「Nippon Steel commissions slab casting facility with an an...」。整體情緒偏負面，需留意潛在風險。",
+    "signals": [
+      {
+        "text": "Nippon Steel commissions slab casting facility with an annual capacity of 500...（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Higher Interest Rates Weighed on Vulcan Materials’ (VMC) Performance - Yahoo ...（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
