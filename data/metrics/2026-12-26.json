@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-26",
+  "total_events": 4,
+  "by_company": {
+    "caterpillar": {
+      "count": 3,
+      "sentiment_avg": 0.33
+    }
+  },
+  "by_topic": {
+    "earnings": {
+      "count": 4,
+      "sentiment_avg": 0.25
+    }
+  },
+  "baselines_used": {
+    "companies": {},
+    "topics": {}
+  },
+  "supply_chain_activity": []
+}

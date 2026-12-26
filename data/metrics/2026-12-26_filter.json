@@ -1,0 +1,16 @@
+{
+  "total_raw": 430,
+  "dup_title": 228,
+  "no_date": 0,
+  "too_old": 131,
+  "gate1_fail": 35,
+  "gate2_fail": 27,
+  "passed": 9,
+  "gate2_samples": [
+    "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+    "Asia Cement Co., Ltd Market Cap – KRX:183190 - TradingView",
+    "Vulcan Materials Company (Holding Company) Market Cap – NYSE:VMC - TradingView",
+    "Caterpillar vs. Vertiv: Which Industrial Stock Is a Better Buy for 2027? - The Motley Fool",
+    "Granite Geek: Birds ask you to take pity on the humble caterpillar, even though it's a garden scourg"
+  ]
+}
