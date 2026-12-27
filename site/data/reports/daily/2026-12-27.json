@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T15:02:21.540080Z",
+  "top_events": [],
+  "anomalies": [],
+  "topic_trends": {},
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 0,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0
+    },
+    "top_companies": [],
+    "top_topics": []
+  },
+  "filter_audit": {
+    "total_raw": 317,
+    "dup_title": 140,
+    "too_old": 129,
+    "gate1_blocked": 27,
+    "gate2_blocked": 20,
+    "passed": 1,
+    "pass_rate": "0.6%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "Asia Cement (China) Holdings Corporation (0743.HK) Stock Price, News, Quote & History - Yahoo! Finan",
+      "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+      "Asia Cement Co., Ltd Market Cap – KRX:183190 - TradingView",
+      "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+      "Nippon Steel Corp (NPS.MU) Seasonal returns chart - Yahoo Finance UK"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "2026-12-27 無房地產產業相關事件。市場處於平靜狀態，無重大訊號。",
+    "signals": [
+      {
+        "text": "今日無重大異常訊號，產業動態平穩。",
+        "level": "green"
+      },
+      {
+        "text": "建議持續監控後續發展動態。",
+        "level": "green"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}
