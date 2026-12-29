@@ -1,0 +1,16 @@
+{
+  "total_raw": 505,
+  "dup_title": 245,
+  "no_date": 0,
+  "too_old": 177,
+  "gate1_fail": 24,
+  "gate2_fail": 37,
+  "passed": 22,
+  "gate2_samples": [
+    "Asia Cement (China) Holdings Corporation (0743.HK) Stock Price, News, Quote & History - Yahoo! Finan",
+    "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+    "Asia Cement Co., Ltd Market Cap – KRX:183190 - TradingView",
+    "Nippon Steel starts commercial operations at new stainless steel slab caster in Japan - SteelOrbis",
+    "Nippon Steel Corp (NPS.HM) valuation measures and financial statistics - Yahoo Finance UK"
+  ]
+}
