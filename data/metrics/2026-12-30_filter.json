@@ -1,0 +1,16 @@
+{
+  "total_raw": 514,
+  "dup_title": 249,
+  "no_date": 0,
+  "too_old": 189,
+  "gate1_fail": 24,
+  "gate2_fail": 26,
+  "passed": 26,
+  "gate2_samples": [
+    "Asia Cement (China) Holdings Corporation (0743.HK) Stock Price, News, Quote & History - Yahoo! Finan",
+    "Asia Cement mine report sent back for revisions in first environmental review - Taiwan News",
+    "Japan plans to triple green steel subsidies for public construction projects in FY2027 - SteelOrbis",
+    "Nippon Steel Corp (NPS.HM) Income Statement - Yahoo Finance - Yahoo! Finance Canada",
+    "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom - Yahoo Finance"
+  ]
+}
