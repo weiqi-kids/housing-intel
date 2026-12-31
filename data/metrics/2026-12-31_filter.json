@@ -1,0 +1,16 @@
+{
+  "total_raw": 517,
+  "dup_title": 247,
+  "no_date": 0,
+  "too_old": 193,
+  "gate1_fail": 21,
+  "gate2_fail": 25,
+  "passed": 31,
+  "gate2_samples": [
+    "Asia Cement (China) Holdings Corporation (0743.HK) Stock Price, News, Quote & History - Yahoo! Finan",
+    "Blame Goldman and Caterpillar for the Dow Losing 50,000 - Yahoo Finance",
+    "3 New Caterpillar Mini Excavators Expected To Come Out In 2027 - Yahoo Autos",
+    "Caterpillar Just Got a Painful Reminder of the Risks of the AI Boom - Yahoo Finance",
+    "Get Paid To Wait For Caterpillar At A Discount - Trefis"
+  ]
+}
