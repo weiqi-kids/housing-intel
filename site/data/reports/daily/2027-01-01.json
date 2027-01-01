@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:20:42.677738Z",
+  "top_events": [
+    {
+      "rank": 1,
+      "event_id": "caterpillar-2027-01-01-001",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run? - Yahoo Finance",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1R5d0FMc0V6QWVodDEwckhKVU8tMjdTdXE4V1dqMlUwSHhKU09qcFdYRldTS2hTb2dNWUk5ZW0tOTRfNUpUYjljUloxNDFuX2Nrc0RuUkxVODQ1WUFNMlljUXNFOXh4Ul9CVDJHazFwSi1nUVBCT0U3TzRtellIbjBRTVQ4bnVTRzZzQnVIbFpEdllJeUdBTW51SDd0aHVPalE?oc=5"
+    },
+    {
+      "rank": 2,
+      "event_id": "caterpillar-2027-01-01-002",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Caterpillar's Drop Made The Stock Fair, Not Cheap - Yahoo Finance",
+      "companies": [
+        "caterpillar"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNmdIdjdpQU5nQy1XQzQ2UkZBdExsTE5HMHZrcFlEdy1GNWcxeGRSMGVwLXVXYTM4d3pkSWNWLWF0NzJjUnZFMlZrRWcwSTN6dVZmemh6RnBSQjNvaFZYOXRFLWhvNGttd2ZwTThNb0JscWh5WW05Sk93SEl3cTg4dFZqS25TOWdabDdkbDBWVU1TYjF3TEFRRVlfRU11em8?oc=5"
+    },
+    {
+      "rank": 3,
+      "event_id": "pultegroup-2027-01-01-003",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Bear of the Day: PulteGroup (PHM) - Yahoo! Finance Canada",
+      "companies": [
+        "pultegroup"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqc1JKT2twNHduODVGdEU4RzZkVGZhTldISFR1YTBsNzh2eTZQLXVVZWJDSVNOTC1hY3lTZFRXekUtd2FSU0VvUTBzSDBtNTVONl9ZaFNueThxbC03UXQ2NWQ4dDM4OU9qNVNBZFlsVHRWN0w1ano1eVBRcmc?oc=5"
+    },
+    {
+      "rank": 4,
+      "event_id": "unknown-2027-01-01-005",
+      "importance_score": 0.75,
+      "importance_reasons": [
+        "涉及財報"
+      ],
+      "title": "Salesboom Releases 23rd Anniversary Construction CRM Edition for All Sub-Industries, From Building Supply to Contractors - The Detroit News",
+      "companies": [],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [
+        "earnings"
+      ],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQY2IxVklhX05Jdmk4bDVzbUVfSGF3cWdLeTY3eVVaZGtXbExlbHVzRlJLcUpYNWZ4ZmxlWUNHNERUdGIzUzZxamw1YkdUeW1JWkZmQmw0cU9EbDFmYzczNGdBTXVEeXp4VHBFZ3MyUTY2NE44bVpwSlJTS2VqZHNjZkdaS2FseUJwb2JjelhqTWVkUURBbzdTQkd3RE1aUzBDZGN2dkUxY2pyWmhhbkFJczNjMXRZUnczX3JGbDFaZXh3NXZYNEJxdGlteGFod041WmE4RkQzb18zblZtZEFmYnNMS2NGVE9DcU12Q19CZ0hFdUhkTGNKYXBDcFUyMUlwclNPeklR?oc=5"
+    },
+    {
+      "rank": 5,
+      "event_id": "pultegroup-2027-01-01-004",
+      "importance_score": 0.5,
+      "importance_reasons": [],
+      "title": "Bear of the Day: PulteGroup (PHM) - Zacks Investment Research",
+      "companies": [
+        "pultegroup"
+      ],
+      "related": {
+        "customers": [],
+        "suppliers": []
+      },
+      "topics": [],
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.0
+      },
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB1RzF4a0hjeGpJUU9mcVNZWWxVbkZ5MFpHYTNya2JlTW12eE5feUhxbW9ja0RGR2xLdzh1Wnhsb3dzQW9yOHp2d2JaQmh1ZFREU1hoYk5NZmcxS3UzQkgwTGozY09xcVUwNG5RZGNGb0VuRUFGaGF4ZGxxQQ?oc=5"
+    }
+  ],
+  "anomalies": [],
+  "topic_trends": {
+    "earnings": {
+      "today": 4,
+      "7d_avg": 0,
+      "30d_avg": 0,
+      "yoy_same_week": null,
+      "trend": "new",
+      "consecutive_weeks_rising": 0,
+      "sentiment_today": 0.0,
+      "sentiment_7d_avg": null
+    }
+  },
+  "supply_chain_activity": [],
+  "stats": {
+    "total_events": 5,
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0
+    },
+    "top_companies": [
+      {
+        "id": "caterpillar",
+        "count": 2
+      },
+      {
+        "id": "pultegroup",
+        "count": 2
+      }
+    ],
+    "top_topics": [
+      {
+        "id": "earnings",
+        "count": 4
+      }
+    ]
+  },
+  "filter_audit": {
+    "total_raw": 520,
+    "dup_title": 263,
+    "too_old": 198,
+    "gate1_blocked": 17,
+    "gate2_blocked": 29,
+    "passed": 13,
+    "pass_rate": "5.1%",
+    "gate2_block_rate": "11.3%",
+    "gate2_samples": [
+      "Nippon Steel Corp (NPS.HM) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+      "Nippon Steel Corp (NPS.HM) interactive stock chart - Yahoo Finance UK",
+      "Is It Too Late To Consider Buying Vulcan Materials Company (NYSE:VMC)? - Moomoo",
+      "3 New Caterpillar Mini Excavators Expected To Come Out In 2027 - SlashGear",
+      "Blame Goldman and Caterpillar for the Dow Losing 50,000 - Yahoo Finance"
+    ],
+    "alert": false
+  },
+  "llm_analysis": {
+    "summary": "今日共 5 則事件，焦點為CAT、Pulte相關動態：「Is Caterpillar (CAT) Reasonable After A 178% Five Year Ru...」。主要關注主題為財報，市場情緒中性。",
+    "signals": [
+      {
+        "text": "Is Caterpillar (CAT) Reasonable After A 178% Five Year Run? - Yahoo Finance（財報）",
+        "level": "yellow"
+      },
+      {
+        "text": "Caterpillar's Drop Made The Stock Fair, Not Cheap - Yahoo Finance（財報）",
+        "level": "yellow"
+      }
+    ]
+  },
+  "generated_by": "claude-cli"
+}

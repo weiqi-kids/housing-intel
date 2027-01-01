@@ -1,0 +1,16 @@
+{
+  "total_raw": 520,
+  "dup_title": 263,
+  "no_date": 0,
+  "too_old": 198,
+  "gate1_fail": 17,
+  "gate2_fail": 29,
+  "passed": 13,
+  "gate2_samples": [
+    "Nippon Steel Corp (NPS.HM) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+    "Nippon Steel Corp (NPS.HM) interactive stock chart - Yahoo Finance UK",
+    "Is It Too Late To Consider Buying Vulcan Materials Company (NYSE:VMC)? - Moomoo",
+    "3 New Caterpillar Mini Excavators Expected To Come Out In 2027 - SlashGear",
+    "Blame Goldman and Caterpillar for the Dow Losing 50,000 - Yahoo Finance"
+  ]
+}
